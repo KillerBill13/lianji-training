@@ -1,0 +1,6 @@
+{
+  "name": "练迹",
+  "description": "离线原生力量与间歇训练记录应用：支持组间计时、后台提醒、按计划递增与历史回看。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

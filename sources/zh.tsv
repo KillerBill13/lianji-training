@@ -1,0 +1,888 @@
+id	original	title	family	mode	gear	risk	step	note	checked
+3_4_Sit-Up	3/4 Sit-Up		核心	BODY			2.5		0
+90_90_Hamstring	90/90 Hamstring		髋主导	BODY			2.5		0
+Ab_Crunch_Machine	Ab Crunch Machine		核心	LOAD	固定器械		2.5		0
+Ab_Roller	Ab Roller		核心	BODY	其他器材		2.5		0
+Adductor	Adductor		其他	BODY	泡沫轴		2.5		0
+Adductor_Groin	Adductor/Groin		其他	BODY			2.5		0
+Advanced_Kettlebell_Windmill	Advanced Kettlebell Windmill		核心	LOAD	壶铃		2.5		0
+Air_Bike	Air Bike		核心	BODY			2.5		0
+All_Fours_Quad_Stretch	All Fours Quad Stretch		膝主导	BODY			2.5		0
+Alternate_Hammer_Curl	Alternate Hammer Curl		其他	LOAD	哑铃		1		0
+Alternate_Heel_Touchers	Alternate Heel Touchers		核心	BODY			2.5		0
+Alternate_Incline_Dumbbell_Curl	Alternate Incline Dumbbell Curl		其他	LOAD	哑铃		1		0
+Alternate_Leg_Diagonal_Bound	Alternate Leg Diagonal Bound		膝主导	BODY			2.5		0
+Alternating_Cable_Shoulder_Press	Alternating Cable Shoulder Press		垂直推	LOAD	龙门架		2.5		0
+Alternating_Deltoid_Raise	Alternating Deltoid Raise		垂直推	LOAD	哑铃		1		0
+Alternating_Floor_Press	Alternating Floor Press		水平推	LOAD	壶铃		2.5		0
+Alternating_Hang_Clean	Alternating Hang Clean		髋主导	LOAD	壶铃		2.5		0
+Alternating_Kettlebell_Press	Alternating Kettlebell Press		垂直推	LOAD	壶铃		2.5		0
+Alternating_Kettlebell_Row	Alternating Kettlebell Row		上肢拉	LOAD	壶铃		2.5		0
+Alternating_Renegade_Row	Alternating Renegade Row		上肢拉	LOAD	壶铃		2.5		0
+Ankle_Circles	Ankle Circles		其他	BODY			2.5		0
+Ankle_On_The_Knee	Ankle On The Knee		髋主导	BODY			2.5		0
+Anterior_Tibialis-SMR	Anterior Tibialis-SMR		其他	BODY	其他器材		2.5		0
+Anti-Gravity_Press	Anti-Gravity Press		垂直推	LOAD	杠铃		2.5		0
+Aqua_Jogging	Aqua Jogging		膝主导	CARDIO	其他器材		2.5		0
+Arm_Circles	Arm Circles		垂直推	BODY			2.5		0
+Arnold_Dumbbell_Press	Arnold Dumbbell Press		垂直推	LOAD	哑铃		1		0
+Around_The_Worlds	Around The Worlds		水平推	LOAD	哑铃		1		0
+Atlas_Stone_Trainer	Atlas Stone Trainer		其他	BODY	其他器材		2.5		0
+Atlas_Stones	Atlas Stones		其他	BODY	其他器材		2.5		0
+Axle_Deadlift	Axle Deadlift		其他	BODY	其他器材		2.5		0
+Back_Flyes_-_With_Bands	Back Flyes - With Bands		垂直推	BODY	弹力带		2.5		0
+Backward_Drag	Backward Drag		膝主导	BODY	其他器材		2.5		0
+Backward_Medicine_Ball_Throw	Backward Medicine Ball Throw		垂直推	BODY	药球		2.5		0
+Balance_Board	Balance Board		其他	BODY	其他器材		2.5		0
+Ball_Leg_Curl	Ball Leg Curl		髋主导	BODY	健身球		2.5		0
+Band_Assisted_Pull-Up	Band Assisted Pull-Up		上肢拉	BODY	其他器材		2.5		0
+Band_Good_Morning	Band Good Morning		髋主导	BODY	弹力带		2.5		0
+Band_Good_Morning_Pull_Through	Band Good Morning (Pull Through)		髋主导	BODY	弹力带		2.5		0
+Band_Hip_Adductions	Band Hip Adductions		其他	BODY	弹力带		2.5		0
+Band_Pull_Apart	Band Pull Apart		垂直推	BODY	弹力带		2.5		0
+Band_Skull_Crusher	Band Skull Crusher		其他	BODY	弹力带		2.5		0
+Barbell_Ab_Rollout	Barbell Ab Rollout		核心	LOAD	杠铃		2.5		0
+Barbell_Ab_Rollout_-_On_Knees	Barbell Ab Rollout - On Knees		核心	LOAD	杠铃		2.5		0
+Barbell_Bench_Press_-_Medium_Grip	Barbell Bench Press - Medium Grip	中握杠铃卧推	水平推	LOAD	杠铃		2.5		0
+Barbell_Curl	Barbell Curl		其他	LOAD	杠铃		2.5		0
+Barbell_Curls_Lying_Against_An_Incline	Barbell Curls Lying Against An Incline		其他	LOAD	杠铃		2.5		0
+Barbell_Deadlift	Barbell Deadlift	杠铃硬拉	其他	LOAD	杠铃		2.5		0
+Barbell_Full_Squat	Barbell Full Squat		膝主导	LOAD	杠铃		2.5		0
+Barbell_Glute_Bridge	Barbell Glute Bridge		髋主导	LOAD	杠铃		2.5		0
+Barbell_Guillotine_Bench_Press	Barbell Guillotine Bench Press		水平推	LOAD	杠铃		2.5		0
+Barbell_Hack_Squat	Barbell Hack Squat		膝主导	LOAD	杠铃		2.5		0
+Barbell_Hip_Thrust	Barbell Hip Thrust		髋主导	LOAD	杠铃		2.5		0
+Barbell_Incline_Bench_Press_-_Medium_Grip	Barbell Incline Bench Press - Medium Grip		水平推	LOAD	杠铃		2.5		0
+Barbell_Incline_Shoulder_Raise	Barbell Incline Shoulder Raise		垂直推	LOAD	杠铃		2.5		0
+Barbell_Lunge	Barbell Lunge		膝主导	LOAD	杠铃		2.5		0
+Barbell_Rear_Delt_Row	Barbell Rear Delt Row		垂直推	LOAD	杠铃		2.5		0
+Barbell_Rollout_from_Bench	Barbell Rollout from Bench		核心	LOAD	杠铃		2.5		0
+Barbell_Seated_Calf_Raise	Barbell Seated Calf Raise		其他	LOAD	杠铃		2.5		0
+Barbell_Shoulder_Press	Barbell Shoulder Press		垂直推	LOAD	杠铃		2.5		0
+Barbell_Shrug	Barbell Shrug		其他	LOAD	杠铃		2.5		0
+Barbell_Shrug_Behind_The_Back	Barbell Shrug Behind The Back		其他	LOAD	杠铃		2.5		0
+Barbell_Side_Bend	Barbell Side Bend		核心	LOAD	杠铃		2.5		0
+Barbell_Side_Split_Squat	Barbell Side Split Squat		膝主导	LOAD	杠铃		2.5		0
+Barbell_Squat	Barbell Squat	杠铃深蹲	膝主导	LOAD	杠铃		2.5		0
+Barbell_Squat_To_A_Bench	Barbell Squat To A Bench		膝主导	LOAD	杠铃		2.5		0
+Barbell_Step_Ups	Barbell Step Ups		膝主导	LOAD	杠铃		2.5		0
+Barbell_Walking_Lunge	Barbell Walking Lunge		膝主导	LOAD	杠铃		2.5		0
+Battling_Ropes	Battling Ropes		垂直推	BODY	其他器材		2.5		0
+Bear_Crawl_Sled_Drags	Bear Crawl Sled Drags		膝主导	BODY	其他器材		2.5		0
+Behind_Head_Chest_Stretch	Behind Head Chest Stretch		水平推	BODY	其他器材		2.5		0
+Bench_Dips	Bench Dips		其他	BODY			2.5		0
+Bench_Jump	Bench Jump		膝主导	BODY			2.5		0
+Bench_Press_-_Powerlifting	Bench Press - Powerlifting		其他	LOAD	杠铃		2.5		0
+Bench_Press_-_With_Bands	Bench Press - With Bands		水平推	BODY	弹力带		2.5		0
+Bench_Press_with_Chains	Bench Press with Chains		其他	LOAD	杠铃		2.5		0
+Bench_Sprint	Bench Sprint		膝主导	BODY	其他器材		2.5		0
+Bent-Arm_Barbell_Pullover	Bent-Arm Barbell Pullover		上肢拉	LOAD	杠铃		2.5		0
+Bent-Arm_Dumbbell_Pullover	Bent-Arm Dumbbell Pullover		水平推	LOAD	哑铃		1		0
+Bent-Knee_Hip_Raise	Bent-Knee Hip Raise		核心	BODY			2.5		0
+Bent_Over_Barbell_Row	Bent Over Barbell Row		上肢拉	LOAD	杠铃		2.5		0
+Bent_Over_Dumbbell_Rear_Delt_Raise_With_Head_On_Bench	Bent Over Dumbbell Rear Delt Raise With Head On Bench		垂直推	LOAD	哑铃		1		0
+Bent_Over_Low-Pulley_Side_Lateral	Bent Over Low-Pulley Side Lateral		垂直推	LOAD	龙门架		2.5		0
+Bent_Over_One-Arm_Long_Bar_Row	Bent Over One-Arm Long Bar Row		上肢拉	LOAD	杠铃		2.5		0
+Bent_Over_Two-Arm_Long_Bar_Row	Bent Over Two-Arm Long Bar Row		上肢拉	LOAD	杠铃		2.5		0
+Bent_Over_Two-Dumbbell_Row	Bent Over Two-Dumbbell Row		上肢拉	LOAD	哑铃		1		0
+Bent_Over_Two-Dumbbell_Row_With_Palms_In	Bent Over Two-Dumbbell Row With Palms In		上肢拉	LOAD	哑铃		1		0
+Bent_Press	Bent Press		核心	LOAD	壶铃		2.5		0
+Bicycling	Bicycling		膝主导	CARDIO	其他器材		2.5		0
+Bicycling_Stationary	Bicycling, Stationary		膝主导	CARDIO	固定器械		2.5		0
+Board_Press	Board Press		其他	LOAD	杠铃		2.5		0
+Body-Up	Body-Up		其他	BODY			2.5		0
+Body_Tricep_Press	Body Tricep Press		其他	BODY			2.5		0
+Bodyweight_Flyes	Bodyweight Flyes		水平推	BODY	曲杆		2.5		0
+Bodyweight_Mid_Row	Bodyweight Mid Row		上肢拉	BODY	其他器材		2.5		0
+Bodyweight_Squat	Bodyweight Squat		膝主导	BODY			2.5		0
+Bodyweight_Walking_Lunge	Bodyweight Walking Lunge		膝主导	BODY			2.5		0
+Bosu_Ball_Cable_Crunch_With_Side_Bends	Bosu Ball Cable Crunch With Side Bends		核心	LOAD	龙门架		2.5		0
+Bottoms-Up_Clean_From_The_Hang_Position	Bottoms-Up Clean From The Hang Position		其他	LOAD	壶铃		2.5		0
+Bottoms_Up	Bottoms Up		核心	BODY			2.5		0
+Box_Jump_Multiple_Response	Box Jump (Multiple Response)		髋主导	BODY	其他器材		2.5		0
+Box_Skip	Box Skip		髋主导	BODY	其他器材		2.5		0
+Box_Squat	Box Squat		膝主导	LOAD	杠铃		2.5		0
+Box_Squat_with_Bands	Box Squat with Bands		膝主导	LOAD	杠铃		2.5		0
+Box_Squat_with_Chains	Box Squat with Chains		膝主导	LOAD	杠铃		2.5		0
+Brachialis-SMR	Brachialis-SMR		其他	BODY	泡沫轴		2.5		0
+Bradford_Rocky_Presses	Bradford/Rocky Presses		垂直推	LOAD	杠铃		2.5		0
+Burpees	Burpees		膝主导	CARDIO			2.5		0
+Butt-Ups	Butt-Ups		核心	BODY			2.5		0
+Butt_Lift_Bridge	Butt Lift (Bridge)		髋主导	BODY			2.5		0
+Butterfly	Butterfly		水平推	LOAD	固定器械		2.5		0
+Cable_Chest_Press	Cable Chest Press		水平推	LOAD	龙门架		2.5		0
+Cable_Crossover	Cable Crossover		水平推	LOAD	龙门架		2.5		0
+Cable_Crunch	Cable Crunch		核心	LOAD	龙门架		2.5		0
+Cable_Deadlifts	Cable Deadlifts		膝主导	LOAD	龙门架		2.5		0
+Cable_Hammer_Curls_-_Rope_Attachment	Cable Hammer Curls - Rope Attachment		其他	LOAD	龙门架		2.5		0
+Cable_Hip_Adduction	Cable Hip Adduction		膝主导	LOAD	龙门架		2.5		0
+Cable_Incline_Pushdown	Cable Incline Pushdown		上肢拉	LOAD	龙门架		2.5		0
+Cable_Incline_Triceps_Extension	Cable Incline Triceps Extension		其他	LOAD	龙门架		2.5		0
+Cable_Internal_Rotation	Cable Internal Rotation		垂直推	LOAD	龙门架		2.5		0
+Cable_Iron_Cross	Cable Iron Cross		水平推	LOAD	龙门架		2.5		0
+Cable_Judo_Flip	Cable Judo Flip		核心	LOAD	龙门架		2.5		0
+Cable_Lying_Triceps_Extension	Cable Lying Triceps Extension		其他	LOAD	龙门架		2.5		0
+Cable_One_Arm_Tricep_Extension	Cable One Arm Tricep Extension		其他	LOAD	龙门架		2.5		0
+Cable_Preacher_Curl	Cable Preacher Curl		其他	LOAD	龙门架		2.5		0
+Cable_Rear_Delt_Fly	Cable Rear Delt Fly		垂直推	LOAD	龙门架		2.5		0
+Cable_Reverse_Crunch	Cable Reverse Crunch		核心	LOAD	龙门架		2.5		0
+Cable_Rope_Overhead_Triceps_Extension	Cable Rope Overhead Triceps Extension		其他	LOAD	龙门架		2.5		0
+Cable_Rope_Rear-Delt_Rows	Cable Rope Rear-Delt Rows		垂直推	LOAD	龙门架		2.5		0
+Cable_Russian_Twists	Cable Russian Twists		核心	LOAD	龙门架		2.5		0
+Cable_Seated_Crunch	Cable Seated Crunch		核心	LOAD	龙门架		2.5		0
+Cable_Seated_Lateral_Raise	Cable Seated Lateral Raise		垂直推	LOAD	龙门架		2.5		0
+Cable_Shoulder_Press	Cable Shoulder Press		垂直推	LOAD	龙门架		2.5		0
+Cable_Shrugs	Cable Shrugs		其他	LOAD	龙门架		2.5		0
+Cable_Wrist_Curl	Cable Wrist Curl		其他	LOAD	龙门架		2.5		0
+Calf-Machine_Shoulder_Shrug	Calf-Machine Shoulder Shrug		其他	LOAD	固定器械		2.5		0
+Calf_Press	Calf Press		其他	LOAD	固定器械		2.5		0
+Calf_Press_On_The_Leg_Press_Machine	Calf Press On The Leg Press Machine		其他	LOAD	固定器械		2.5		0
+Calf_Raise_On_A_Dumbbell	Calf Raise On A Dumbbell		其他	LOAD	哑铃		1		0
+Calf_Raises_-_With_Bands	Calf Raises - With Bands		其他	BODY	弹力带		2.5		0
+Calf_Stretch_Elbows_Against_Wall	Calf Stretch Elbows Against Wall		其他	BODY			2.5		0
+Calf_Stretch_Hands_Against_Wall	Calf Stretch Hands Against Wall		其他	BODY			2.5		0
+Calves-SMR	Calves-SMR		其他	BODY	泡沫轴		2.5		0
+Car_Deadlift	Car Deadlift		膝主导	BODY	其他器材		2.5		0
+Car_Drivers	Car Drivers		垂直推	LOAD	杠铃		2.5		0
+Carioca_Quick_Step	Carioca Quick Step		其他	BODY			2.5		0
+Cat_Stretch	Cat Stretch		其他	BODY			2.5		0
+Catch_and_Overhead_Throw	Catch and Overhead Throw		上肢拉	BODY	药球		2.5		0
+Chain_Handle_Extension	Chain Handle Extension		其他	BODY	其他器材		2.5		0
+Chain_Press	Chain Press		水平推	BODY	其他器材		2.5		0
+Chair_Leg_Extended_Stretch	Chair Leg Extended Stretch		髋主导	BODY	其他器材		2.5		0
+Chair_Lower_Back_Stretch	Chair Lower Back Stretch		上肢拉	BODY	其他器材		2.5		0
+Chair_Squat	Chair Squat		膝主导	LOAD	固定器械		2.5		0
+Chair_Upper_Body_Stretch	Chair Upper Body Stretch		垂直推	BODY	其他器材		2.5		0
+Chest_And_Front_Of_Shoulder_Stretch	Chest And Front Of Shoulder Stretch		水平推	BODY	其他器材		2.5		0
+Chest_Push_from_3_point_stance	Chest Push from 3 point stance		水平推	BODY	药球		2.5		0
+Chest_Push_multiple_response	Chest Push (multiple response)		水平推	BODY	药球		2.5		0
+Chest_Push_single_response	Chest Push (single response)		水平推	BODY	药球		2.5		0
+Chest_Push_with_Run_Release	Chest Push with Run Release		水平推	BODY	药球		2.5		0
+Chest_Stretch_on_Stability_Ball	Chest Stretch on Stability Ball		水平推	BODY	健身球		2.5		0
+Childs_Pose	Child's Pose		其他	BODY			2.5		0
+Chin-Up	Chin-Up	反握引体向上	上肢拉	BODY			2.5		0
+Chin_To_Chest_Stretch	Chin To Chest Stretch		其他	BODY			2.5		0
+Circus_Bell	Circus Bell		垂直推	BODY	其他器材		2.5		0
+Clean	Clean		髋主导	LOAD	杠铃		2.5		0
+Clean_Deadlift	Clean Deadlift		髋主导	LOAD	杠铃		2.5		0
+Clean_Pull	Clean Pull		膝主导	LOAD	杠铃		2.5		0
+Clean_Shrug	Clean Shrug		其他	LOAD	杠铃		2.5		0
+Clean_and_Jerk	Clean and Jerk		垂直推	LOAD	杠铃		2.5		0
+Clean_and_Press	Clean and Press		垂直推	LOAD	杠铃		2.5		0
+Clean_from_Blocks	Clean from Blocks		膝主导	LOAD	杠铃		2.5		0
+Clock_Push-Up	Clock Push-Up		水平推	BODY			2.5		0
+Close-Grip_Barbell_Bench_Press	Close-Grip Barbell Bench Press		其他	LOAD	杠铃		2.5		0
+Close-Grip_Dumbbell_Press	Close-Grip Dumbbell Press		其他	LOAD	哑铃		1		0
+Close-Grip_EZ-Bar_Curl_with_Band	Close-Grip EZ-Bar Curl with Band		其他	BODY	曲杆		2.5		0
+Close-Grip_EZ-Bar_Press	Close-Grip EZ-Bar Press		其他	BODY	曲杆		2.5		0
+Close-Grip_EZ_Bar_Curl	Close-Grip EZ Bar Curl		其他	LOAD	杠铃		2.5		0
+Close-Grip_Front_Lat_Pulldown	Close-Grip Front Lat Pulldown		上肢拉	LOAD	龙门架		2.5		0
+Close-Grip_Push-Up_off_of_a_Dumbbell	Close-Grip Push-Up off of a Dumbbell		其他	BODY			2.5		0
+Close-Grip_Standing_Barbell_Curl	Close-Grip Standing Barbell Curl		其他	LOAD	杠铃		2.5		0
+Cocoons	Cocoons		核心	BODY			2.5		0
+Conans_Wheel	Conan's Wheel		膝主导	BODY	其他器材		2.5		0
+Concentration_Curls	Concentration Curls		其他	LOAD	哑铃		1		0
+Cross-Body_Crunch	Cross-Body Crunch		核心	BODY			2.5		0
+Cross_Body_Hammer_Curl	Cross Body Hammer Curl		其他	LOAD	哑铃		1		0
+Cross_Over_-_With_Bands	Cross Over - With Bands		水平推	BODY	弹力带		2.5		0
+Crossover_Reverse_Lunge	Crossover Reverse Lunge		其他	BODY			2.5		0
+Crucifix	Crucifix		垂直推	BODY	其他器材		2.5		0
+Crunch_-_Hands_Overhead	Crunch - Hands Overhead		核心	BODY			2.5		0
+Crunch_-_Legs_On_Exercise_Ball	Crunch - Legs On Exercise Ball		核心	BODY			2.5		0
+Crunches	Crunches		核心	BODY			2.5		0
+Cuban_Press	Cuban Press		垂直推	LOAD	哑铃		1		0
+Dancers_Stretch	Dancer's Stretch		其他	BODY			2.5		0
+Dead_Bug	Dead Bug		核心	BODY			2.5		0
+Deadlift_with_Bands	Deadlift with Bands		其他	LOAD	杠铃		2.5		0
+Deadlift_with_Chains	Deadlift with Chains		其他	LOAD	杠铃		2.5		0
+Decline_Barbell_Bench_Press	Decline Barbell Bench Press		水平推	LOAD	杠铃		2.5		0
+Decline_Close-Grip_Bench_To_Skull_Crusher	Decline Close-Grip Bench To Skull Crusher		其他	LOAD	杠铃		2.5		0
+Decline_Crunch	Decline Crunch		核心	BODY			2.5		0
+Decline_Dumbbell_Bench_Press	Decline Dumbbell Bench Press		水平推	LOAD	哑铃		1		0
+Decline_Dumbbell_Flyes	Decline Dumbbell Flyes		水平推	LOAD	哑铃		1		0
+Decline_Dumbbell_Triceps_Extension	Decline Dumbbell Triceps Extension		其他	LOAD	哑铃		1		0
+Decline_EZ_Bar_Triceps_Extension	Decline EZ Bar Triceps Extension		其他	LOAD	杠铃		2.5		0
+Decline_Oblique_Crunch	Decline Oblique Crunch		核心	BODY			2.5		0
+Decline_Push-Up	Decline Push-Up		水平推	BODY			2.5		0
+Decline_Reverse_Crunch	Decline Reverse Crunch		核心	BODY			2.5		0
+Decline_Smith_Press	Decline Smith Press		水平推	LOAD	固定器械		2.5		0
+Deficit_Deadlift	Deficit Deadlift		其他	LOAD	杠铃		2.5		0
+Depth_Jump_Leap	Depth Jump Leap		膝主导	BODY	其他器材		2.5		0
+Dip_Machine	Dip Machine		其他	LOAD	固定器械		2.5		0
+Dips_-_Chest_Version	Dips - Chest Version		水平推	BODY	其他器材		2.5		0
+Dips_-_Triceps_Version	Dips - Triceps Version		其他	BODY			2.5		0
+Donkey_Calf_Raises	Donkey Calf Raises		其他	BODY	其他器材		2.5		0
+Double_Kettlebell_Alternating_Hang_Clean	Double Kettlebell Alternating Hang Clean		髋主导	LOAD	壶铃		2.5		0
+Double_Kettlebell_Jerk	Double Kettlebell Jerk		垂直推	LOAD	壶铃		2.5		0
+Double_Kettlebell_Push_Press	Double Kettlebell Push Press		垂直推	LOAD	壶铃		2.5		0
+Double_Kettlebell_Snatch	Double Kettlebell Snatch		垂直推	LOAD	壶铃		2.5		0
+Double_Kettlebell_Windmill	Double Kettlebell Windmill		核心	LOAD	壶铃		2.5		0
+Double_Leg_Butt_Kick	Double Leg Butt Kick		膝主导	BODY			2.5		0
+Downward_Facing_Balance	Downward Facing Balance		髋主导	BODY	健身球		2.5		0
+Drag_Curl	Drag Curl		其他	LOAD	杠铃		2.5		0
+Drop_Push	Drop Push		水平推	BODY	其他器材		2.5		0
+Dumbbell_Alternate_Bicep_Curl	Dumbbell Alternate Bicep Curl		其他	LOAD	哑铃		1		0
+Dumbbell_Bench_Press	Dumbbell Bench Press	哑铃卧推	水平推	LOAD	哑铃		1		0
+Dumbbell_Bench_Press_with_Neutral_Grip	Dumbbell Bench Press with Neutral Grip		水平推	LOAD	哑铃		1		0
+Dumbbell_Bicep_Curl	Dumbbell Bicep Curl		其他	LOAD	哑铃		1		0
+Dumbbell_Clean	Dumbbell Clean		髋主导	LOAD	哑铃		1		0
+Dumbbell_Floor_Press	Dumbbell Floor Press		其他	LOAD	哑铃		1		0
+Dumbbell_Flyes	Dumbbell Flyes		水平推	LOAD	哑铃		1		0
+Dumbbell_Incline_Row	Dumbbell Incline Row		上肢拉	LOAD	哑铃		1		0
+Dumbbell_Incline_Shoulder_Raise	Dumbbell Incline Shoulder Raise		垂直推	LOAD	哑铃		1		0
+Dumbbell_Lunges	Dumbbell Lunges		膝主导	LOAD	哑铃		1		0
+Dumbbell_Lying_One-Arm_Rear_Lateral_Raise	Dumbbell Lying One-Arm Rear Lateral Raise		垂直推	LOAD	哑铃		1		0
+Dumbbell_Lying_Pronation	Dumbbell Lying Pronation		其他	LOAD	哑铃		1		0
+Dumbbell_Lying_Rear_Lateral_Raise	Dumbbell Lying Rear Lateral Raise		垂直推	LOAD	哑铃		1		0
+Dumbbell_Lying_Supination	Dumbbell Lying Supination		其他	LOAD	哑铃		1		0
+Dumbbell_One-Arm_Shoulder_Press	Dumbbell One-Arm Shoulder Press		垂直推	LOAD	哑铃		1		0
+Dumbbell_One-Arm_Triceps_Extension	Dumbbell One-Arm Triceps Extension		其他	LOAD	哑铃		1		0
+Dumbbell_One-Arm_Upright_Row	Dumbbell One-Arm Upright Row		垂直推	LOAD	哑铃		1		0
+Dumbbell_Prone_Incline_Curl	Dumbbell Prone Incline Curl		其他	LOAD	哑铃		1		0
+Dumbbell_Raise	Dumbbell Raise		垂直推	LOAD	哑铃		1		0
+Dumbbell_Rear_Lunge	Dumbbell Rear Lunge		膝主导	LOAD	哑铃		1		0
+Dumbbell_Scaption	Dumbbell Scaption		垂直推	LOAD	哑铃		1		0
+Dumbbell_Seated_Box_Jump	Dumbbell Seated Box Jump		膝主导	LOAD	哑铃		1		0
+Dumbbell_Seated_One-Leg_Calf_Raise	Dumbbell Seated One-Leg Calf Raise		其他	LOAD	哑铃		1		0
+Dumbbell_Shoulder_Press	Dumbbell Shoulder Press		垂直推	LOAD	哑铃		1		0
+Dumbbell_Shrug	Dumbbell Shrug		其他	LOAD	哑铃		1		0
+Dumbbell_Side_Bend	Dumbbell Side Bend		核心	LOAD	哑铃		1		0
+Dumbbell_Squat	Dumbbell Squat		膝主导	LOAD	哑铃		1		0
+Dumbbell_Squat_To_A_Bench	Dumbbell Squat To A Bench		膝主导	LOAD	哑铃		1		0
+Dumbbell_Step_Ups	Dumbbell Step Ups		膝主导	LOAD	哑铃		1		0
+Dumbbell_Tricep_Extension_-Pronated_Grip	Dumbbell Tricep Extension -Pronated Grip		其他	LOAD	哑铃		1		0
+Dynamic_Back_Stretch	Dynamic Back Stretch		上肢拉	BODY			2.5		0
+Dynamic_Chest_Stretch	Dynamic Chest Stretch		水平推	BODY			2.5		0
+EZ-Bar_Curl	EZ-Bar Curl		其他	BODY	曲杆		2.5		0
+EZ-Bar_Skullcrusher	EZ-Bar Skullcrusher		其他	BODY	曲杆		2.5		0
+Elbow_Circles	Elbow Circles		垂直推	BODY			2.5		0
+Elbow_to_Knee	Elbow to Knee		核心	BODY			2.5		0
+Elbows_Back	Elbows Back		水平推	BODY			2.5		0
+Elevated_Back_Lunge	Elevated Back Lunge		膝主导	LOAD	杠铃		2.5		0
+Elevated_Cable_Rows	Elevated Cable Rows		上肢拉	LOAD	龙门架		2.5		0
+Elliptical_Trainer	Elliptical Trainer		膝主导	CARDIO	固定器械		2.5		0
+Exercise_Ball_Crunch	Exercise Ball Crunch		核心	BODY	健身球		2.5		0
+Exercise_Ball_Pull-In	Exercise Ball Pull-In		核心	BODY	健身球		2.5		0
+Extended_Range_One-Arm_Kettlebell_Floor_Press	Extended Range One-Arm Kettlebell Floor Press		水平推	LOAD	壶铃		2.5		0
+External_Rotation	External Rotation		垂直推	LOAD	哑铃		1		0
+External_Rotation_with_Band	External Rotation with Band		垂直推	BODY	弹力带		2.5		0
+External_Rotation_with_Cable	External Rotation with Cable		垂直推	LOAD	龙门架		2.5		0
+Face_Pull	Face Pull		垂直推	LOAD	龙门架		2.5		0
+Fan_Bike	Fan Bike		膝主导	CARDIO	固定器械		2.5		0
+Farmers_Walk	Farmer's Walk		其他	BODY	其他器材		2.5		0
+Fast_Skipping	Fast Skipping		膝主导	BODY			2.5		0
+Finger_Curls	Finger Curls		其他	LOAD	杠铃		2.5		0
+Flat_Bench_Cable_Flyes	Flat Bench Cable Flyes		水平推	LOAD	龙门架		2.5		0
+Flat_Bench_Leg_Pull-In	Flat Bench Leg Pull-In		核心	BODY			2.5		0
+Flat_Bench_Lying_Leg_Raise	Flat Bench Lying Leg Raise		核心	BODY			2.5		0
+Flexor_Incline_Dumbbell_Curls	Flexor Incline Dumbbell Curls		其他	LOAD	哑铃		1		0
+Floor_Glute-Ham_Raise	Floor Glute-Ham Raise		髋主导	BODY			2.5		0
+Floor_Press	Floor Press		其他	LOAD	杠铃		2.5		0
+Floor_Press_with_Chains	Floor Press with Chains		其他	LOAD	杠铃		2.5		0
+Flutter_Kicks	Flutter Kicks		髋主导	BODY			2.5		0
+Foot-SMR	Foot-SMR		其他	BODY	其他器材		2.5		0
+Forward_Drag_with_Press	Forward Drag with Press		水平推	BODY	其他器材		2.5		0
+Frankenstein_Squat	Frankenstein Squat		膝主导	LOAD	杠铃		2.5		0
+Freehand_Jump_Squat	Freehand Jump Squat		膝主导	BODY			2.5		0
+Frog_Hops	Frog Hops		膝主导	BODY			2.5		0
+Frog_Sit-Ups	Frog Sit-Ups		核心	BODY			2.5		0
+Front_Barbell_Squat	Front Barbell Squat		膝主导	LOAD	杠铃		2.5		0
+Front_Barbell_Squat_To_A_Bench	Front Barbell Squat To A Bench		膝主导	LOAD	杠铃		2.5		0
+Front_Box_Jump	Front Box Jump		髋主导	BODY	其他器材		2.5		0
+Front_Cable_Raise	Front Cable Raise		垂直推	LOAD	龙门架		2.5		0
+Front_Cone_Hops_or_hurdle_hops	Front Cone Hops (or hurdle hops)		膝主导	BODY	其他器材		2.5		0
+Front_Dumbbell_Raise	Front Dumbbell Raise		垂直推	LOAD	哑铃		1		0
+Front_Incline_Dumbbell_Raise	Front Incline Dumbbell Raise		垂直推	LOAD	哑铃		1		0
+Front_Leg_Raises	Front Leg Raises		髋主导	BODY			2.5		0
+Front_Plate_Raise	Front Plate Raise		垂直推	BODY	其他器材		2.5		0
+Front_Raise_And_Pullover	Front Raise And Pullover		水平推	LOAD	杠铃		2.5		0
+Front_Squat_Clean_Grip	Front Squat (Clean Grip)		膝主导	LOAD	杠铃		2.5		0
+Front_Squats_With_Two_Kettlebells	Front Squats With Two Kettlebells		膝主导	LOAD	壶铃		2.5		0
+Front_Two-Dumbbell_Raise	Front Two-Dumbbell Raise		垂直推	LOAD	哑铃		1		0
+Full_Range-Of-Motion_Lat_Pulldown	Full Range-Of-Motion Lat Pulldown		上肢拉	LOAD	龙门架		2.5		0
+Gironda_Sternum_Chins	Gironda Sternum Chins		上肢拉	BODY	其他器材		2.5		0
+Glute_Ham_Raise	Glute Ham Raise		髋主导	LOAD	固定器械		2.5		0
+Glute_Kickback	Glute Kickback		髋主导	BODY			2.5		0
+Goblet_Squat	Goblet Squat	高脚杯深蹲	膝主导	LOAD	壶铃		2.5		0
+Good_Morning	Good Morning		髋主导	LOAD	杠铃		2.5		0
+Good_Morning_off_Pins	Good Morning off Pins		髋主导	LOAD	杠铃		2.5		0
+Gorilla_Chin_Crunch	Gorilla Chin/Crunch		核心	BODY			2.5		0
+Groin_and_Back_Stretch	Groin and Back Stretch		其他	BODY			2.5		0
+Groiners	Groiners		其他	BODY			2.5		0
+Hack_Squat	Hack Squat		膝主导	LOAD	固定器械		2.5		0
+Hammer_Curls	Hammer Curls		其他	LOAD	哑铃		1		0
+Hammer_Grip_Incline_DB_Bench_Press	Hammer Grip Incline DB Bench Press		水平推	LOAD	哑铃		1		0
+Hamstring-SMR	Hamstring-SMR		髋主导	BODY	泡沫轴		2.5		0
+Hamstring_Stretch	Hamstring Stretch		髋主导	BODY	其他器材		2.5		0
+Handstand_Push-Ups	Handstand Push-Ups		垂直推	BODY			2.5		0
+Hang_Clean	Hang Clean		膝主导	LOAD	杠铃		2.5		0
+Hang_Clean_-_Below_the_Knees	Hang Clean - Below the Knees		膝主导	LOAD	杠铃		2.5		0
+Hang_Snatch	Hang Snatch		髋主导	LOAD	杠铃		2.5		0
+Hang_Snatch_-_Below_Knees	Hang Snatch - Below Knees		髋主导	LOAD	杠铃		2.5		0
+Hanging_Bar_Good_Morning	Hanging Bar Good Morning		髋主导	LOAD	杠铃		2.5		0
+Hanging_Leg_Raise	Hanging Leg Raise		核心	BODY			2.5		0
+Hanging_Pike	Hanging Pike		核心	BODY			2.5		0
+Heaving_Snatch_Balance	Heaving Snatch Balance		膝主导	LOAD	杠铃		2.5		0
+Heavy_Bag_Thrust	Heavy Bag Thrust		水平推	BODY	其他器材		2.5		0
+High_Cable_Curls	High Cable Curls		其他	LOAD	龙门架		2.5		0
+Hip_Circles_prone	Hip Circles (prone)		其他	BODY			2.5		0
+Hip_Extension_with_Bands	Hip Extension with Bands		髋主导	BODY	弹力带		2.5		0
+Hip_Flexion_with_Band	Hip Flexion with Band		膝主导	BODY	弹力带		2.5		0
+Hip_Lift_with_Band	Hip Lift with Band		髋主导	BODY	弹力带		2.5		0
+Hug_A_Ball	Hug A Ball		其他	BODY	健身球		2.5		0
+Hug_Knees_To_Chest	Hug Knees To Chest		其他	BODY			2.5		0
+Hurdle_Hops	Hurdle Hops		髋主导	BODY	其他器材		2.5		0
+Hyperextensions_Back_Extensions	Hyperextensions (Back Extensions)		其他	BODY	其他器材		2.5		0
+Hyperextensions_With_No_Hyperextension_Bench	Hyperextensions With No Hyperextension Bench		其他	BODY			2.5		0
+IT_Band_and_Glute_Stretch	IT Band and Glute Stretch		其他	BODY	其他器材		2.5		0
+Iliotibial_Tract-SMR	Iliotibial Tract-SMR		其他	BODY	泡沫轴		2.5		0
+Inchworm	Inchworm		髋主导	BODY			2.5		0
+Incline_Barbell_Triceps_Extension	Incline Barbell Triceps Extension		其他	LOAD	杠铃		2.5		0
+Incline_Bench_Pull	Incline Bench Pull		上肢拉	LOAD	杠铃		2.5		0
+Incline_Cable_Chest_Press	Incline Cable Chest Press		水平推	LOAD	龙门架		2.5		0
+Incline_Cable_Flye	Incline Cable Flye		水平推	LOAD	龙门架		2.5		0
+Incline_Dumbbell_Bench_With_Palms_Facing_In	Incline Dumbbell Bench With Palms Facing In		水平推	LOAD	哑铃		1		0
+Incline_Dumbbell_Curl	Incline Dumbbell Curl		其他	LOAD	哑铃		1		0
+Incline_Dumbbell_Flyes	Incline Dumbbell Flyes		水平推	LOAD	哑铃		1		0
+Incline_Dumbbell_Flyes_-_With_A_Twist	Incline Dumbbell Flyes - With A Twist		水平推	LOAD	哑铃		1		0
+Incline_Dumbbell_Press	Incline Dumbbell Press		水平推	LOAD	哑铃		1		0
+Incline_Hammer_Curls	Incline Hammer Curls		其他	LOAD	哑铃		1		0
+Incline_Inner_Biceps_Curl	Incline Inner Biceps Curl		其他	LOAD	哑铃		1		0
+Incline_Push-Up	Incline Push-Up		水平推	BODY			2.5		0
+Incline_Push-Up_Close-Grip	Incline Push-Up Close-Grip		其他	BODY			2.5		0
+Incline_Push-Up_Depth_Jump	Incline Push-Up Depth Jump		水平推	BODY	其他器材		2.5		0
+Incline_Push-Up_Medium	Incline Push-Up Medium		水平推	BODY			2.5		0
+Incline_Push-Up_Reverse_Grip	Incline Push-Up Reverse Grip		水平推	BODY			2.5		0
+Incline_Push-Up_Wide	Incline Push-Up Wide		水平推	BODY			2.5		0
+Intermediate_Groin_Stretch	Intermediate Groin Stretch		髋主导	BODY	其他器材		2.5		0
+Intermediate_Hip_Flexor_and_Quad_Stretch	Intermediate Hip Flexor and Quad Stretch		膝主导	BODY	其他器材		2.5		0
+Internal_Rotation_with_Band	Internal Rotation with Band		垂直推	BODY	弹力带		2.5		0
+Inverted_Row	Inverted Row		上肢拉	BODY	其他器材		2.5		0
+Inverted_Row_with_Straps	Inverted Row with Straps		上肢拉	BODY	其他器材		2.5		0
+Iron_Cross	Iron Cross		垂直推	LOAD	哑铃		1		0
+Iron_Crosses_stretch	Iron Crosses (stretch)		膝主导	BODY			2.5		0
+Isometric_Chest_Squeezes	Isometric Chest Squeezes		水平推	BODY			2.5		0
+Isometric_Neck_Exercise_-_Front_And_Back	Isometric Neck Exercise - Front And Back		其他	BODY			2.5		0
+Isometric_Neck_Exercise_-_Sides	Isometric Neck Exercise - Sides		其他	BODY			2.5		0
+Isometric_Wipers	Isometric Wipers		水平推	BODY			2.5		0
+JM_Press	JM Press		其他	LOAD	杠铃		2.5		0
+Jackknife_Sit-Up	Jackknife Sit-Up		核心	BODY			2.5		0
+Janda_Sit-Up	Janda Sit-Up		核心	BODY			2.5		0
+Jefferson_Squats	Jefferson Squats		膝主导	LOAD	杠铃		2.5		0
+Jerk_Balance	Jerk Balance		垂直推	LOAD	杠铃		2.5		0
+Jerk_Dip_Squat	Jerk Dip Squat		膝主导	LOAD	杠铃		2.5		0
+Jogging_Treadmill	Jogging, Treadmill		膝主导	CARDIO	固定器械		2.5		0
+Jumping_Jacks	Jumping Jacks		膝主导	CARDIO			2.5		0
+Keg_Load	Keg Load		其他	BODY	其他器材		2.5		0
+Kettlebell_Arnold_Press	Kettlebell Arnold Press		垂直推	LOAD	壶铃		2.5		0
+Kettlebell_Dead_Clean	Kettlebell Dead Clean		髋主导	LOAD	壶铃		2.5		0
+Kettlebell_Figure_8	Kettlebell Figure 8		核心	LOAD	壶铃		2.5		0
+Kettlebell_Halo	Kettlebell Halo		垂直推	LOAD	壶铃		2.5		0
+Kettlebell_Halo_With_Overhead_Extension	Kettlebell Halo with Overhead Extension		垂直推	LOAD	壶铃		2.5		0
+Kettlebell_Hang_Clean	Kettlebell Hang Clean		髋主导	LOAD	壶铃		2.5		0
+Kettlebell_One-Legged_Deadlift	Kettlebell One-Legged Deadlift		髋主导	LOAD	壶铃		2.5		0
+Kettlebell_Overhead_Triceps_Extension	Kettlebell Overhead Triceps Extension		其他	LOAD	壶铃		2.5		0
+Kettlebell_Pass_Between_The_Legs	Kettlebell Pass Between The Legs		核心	LOAD	壶铃		2.5		0
+Kettlebell_Pirate_Ships	Kettlebell Pirate Ships		垂直推	LOAD	壶铃		2.5		0
+Kettlebell_Pistol_Squat	Kettlebell Pistol Squat		膝主导	LOAD	壶铃		2.5		0
+Kettlebell_Seated_Press	Kettlebell Seated Press		垂直推	LOAD	壶铃		2.5		0
+Kettlebell_Seesaw_Press	Kettlebell Seesaw Press		垂直推	LOAD	壶铃		2.5		0
+Kettlebell_Sumo_High_Pull	Kettlebell Sumo High Pull		其他	LOAD	壶铃		2.5		0
+Kettlebell_Thruster	Kettlebell Thruster		垂直推	LOAD	壶铃		2.5		0
+Kettlebell_Turkish_Get-Up_Lunge_style	Kettlebell Turkish Get-Up (Lunge style)		垂直推	LOAD	壶铃		2.5		0
+Kettlebell_Turkish_Get-Up_Squat_style	Kettlebell Turkish Get-Up (Squat style)		垂直推	LOAD	壶铃		2.5		0
+Kettlebell_Windmill	Kettlebell Windmill		核心	LOAD	壶铃		2.5		0
+Kickboard_Swimming	Kickboard Swimming		膝主导	CARDIO	其他器材		2.5		0
+Kipping_Muscle_Up	Kipping Muscle Up		上肢拉	BODY	其他器材		2.5		0
+Knee_Across_The_Body	Knee Across The Body		髋主导	BODY			2.5		0
+Knee_Circles	Knee Circles		其他	BODY			2.5		0
+Knee_Hip_Raise_On_Parallel_Bars	Knee/Hip Raise On Parallel Bars		核心	BODY	其他器材		2.5		0
+Knee_Tuck_Jump	Knee Tuck Jump		髋主导	BODY			2.5		0
+Kneeling_Arm_Drill	Kneeling Arm Drill		垂直推	BODY			2.5		0
+Kneeling_Cable_Crunch_With_Alternating_Oblique_Twists	Kneeling Cable Crunch With Alternating Oblique Twists		核心	LOAD	龙门架		2.5		0
+Kneeling_Cable_Triceps_Extension	Kneeling Cable Triceps Extension		其他	LOAD	龙门架		2.5		0
+Kneeling_Forearm_Stretch	Kneeling Forearm Stretch		其他	BODY			2.5		0
+Kneeling_High_Pulley_Row	Kneeling High Pulley Row		上肢拉	LOAD	龙门架		2.5		0
+Kneeling_Hip_Flexor	Kneeling Hip Flexor		膝主导	BODY			2.5		0
+Kneeling_Jump_Squat	Kneeling Jump Squat		髋主导	LOAD	杠铃		2.5		0
+Kneeling_Single-Arm_High_Pulley_Row	Kneeling Single-Arm High Pulley Row		上肢拉	LOAD	龙门架		2.5		0
+Kneeling_Squat	Kneeling Squat		髋主导	LOAD	杠铃		2.5		0
+Landmine_180s	Landmine 180's		核心	LOAD	杠铃		2.5		0
+Landmine_Linear_Jammer	Landmine Linear Jammer		垂直推	LOAD	杠铃		2.5		0
+Lateral_Bound	Lateral Bound		其他	BODY			2.5		0
+Lateral_Box_Jump	Lateral Box Jump		其他	BODY	其他器材		2.5		0
+Lateral_Cone_Hops	Lateral Cone Hops		其他	BODY	其他器材		2.5		0
+Lateral_Raise_-_With_Bands	Lateral Raise - With Bands		垂直推	BODY	弹力带		2.5		0
+Latissimus_Dorsi-SMR	Latissimus Dorsi-SMR		上肢拉	BODY	泡沫轴		2.5		0
+Leg-Over_Floor_Press	Leg-Over Floor Press		水平推	LOAD	壶铃		2.5		0
+Leg-Up_Hamstring_Stretch	Leg-Up Hamstring Stretch		髋主导	BODY			2.5		0
+Leg_Extensions	Leg Extensions		膝主导	LOAD	固定器械		2.5		0
+Leg_Lift	Leg Lift		髋主导	BODY			2.5		0
+Leg_Press	Leg Press		膝主导	LOAD	固定器械		2.5		0
+Leg_Pull-In	Leg Pull-In		核心	BODY			2.5		0
+Leverage_Chest_Press	Leverage Chest Press		水平推	LOAD	固定器械		2.5		0
+Leverage_Deadlift	Leverage Deadlift		膝主导	LOAD	固定器械		2.5		0
+Leverage_Decline_Chest_Press	Leverage Decline Chest Press		水平推	LOAD	固定器械		2.5		0
+Leverage_High_Row	Leverage High Row		上肢拉	LOAD	固定器械		2.5		0
+Leverage_Incline_Chest_Press	Leverage Incline Chest Press		水平推	LOAD	固定器械		2.5		0
+Leverage_Iso_Row	Leverage Iso Row		上肢拉	LOAD	固定器械		2.5		0
+Leverage_Shoulder_Press	Leverage Shoulder Press		垂直推	LOAD	固定器械		2.5		0
+Leverage_Shrug	Leverage Shrug		其他	LOAD	固定器械		2.5		0
+Linear_3-Part_Start_Technique	Linear 3-Part Start Technique		髋主导	BODY			2.5		0
+Linear_Acceleration_Wall_Drill	Linear Acceleration Wall Drill		髋主导	BODY			2.5		0
+Linear_Depth_Jump	Linear Depth Jump		膝主导	BODY	其他器材		2.5		0
+Log_Lift	Log Lift		垂直推	BODY	其他器材		2.5		0
+London_Bridges	London Bridges		上肢拉	BODY	其他器材		2.5		0
+Looking_At_Ceiling	Looking At Ceiling		膝主导	BODY			2.5		0
+Low_Cable_Crossover	Low Cable Crossover		水平推	LOAD	龙门架		2.5		0
+Low_Cable_Triceps_Extension	Low Cable Triceps Extension		其他	LOAD	龙门架		2.5		0
+Low_Pulley_Row_To_Neck	Low Pulley Row To Neck		垂直推	LOAD	龙门架		2.5		0
+Lower_Back-SMR	Lower Back-SMR		其他	BODY	泡沫轴		2.5		0
+Lower_Back_Curl	Lower Back Curl		核心	BODY			2.5		0
+Lunge_Pass_Through	Lunge Pass Through		髋主导	LOAD	壶铃		2.5		0
+Lunge_Sprint	Lunge Sprint		膝主导	LOAD	固定器械		2.5		0
+Lying_Bent_Leg_Groin	Lying Bent Leg Groin		其他	BODY	其他器材		2.5		0
+Lying_Cable_Curl	Lying Cable Curl		其他	LOAD	龙门架		2.5		0
+Lying_Cambered_Barbell_Row	Lying Cambered Barbell Row		上肢拉	LOAD	杠铃		2.5		0
+Lying_Close-Grip_Bar_Curl_On_High_Pulley	Lying Close-Grip Bar Curl On High Pulley		其他	LOAD	龙门架		2.5		0
+Lying_Close-Grip_Barbell_Triceps_Extension_Behind_The_Head	Lying Close-Grip Barbell Triceps Extension Behind The Head		其他	LOAD	杠铃		2.5		0
+Lying_Close-Grip_Barbell_Triceps_Press_To_Chin	Lying Close-Grip Barbell Triceps Press To Chin		其他	BODY	曲杆		2.5		0
+Lying_Crossover	Lying Crossover		其他	BODY			2.5		0
+Lying_Dumbbell_Tricep_Extension	Lying Dumbbell Tricep Extension		其他	LOAD	哑铃		1		0
+Lying_Face_Down_Plate_Neck_Resistance	Lying Face Down Plate Neck Resistance		其他	BODY	其他器材		2.5		0
+Lying_Face_Up_Plate_Neck_Resistance	Lying Face Up Plate Neck Resistance		其他	BODY	其他器材		2.5		0
+Lying_Glute	Lying Glute		髋主导	BODY			2.5		0
+Lying_Hamstring	Lying Hamstring		髋主导	BODY	其他器材		2.5		0
+Lying_High_Bench_Barbell_Curl	Lying High Bench Barbell Curl		其他	LOAD	杠铃		2.5		0
+Lying_Leg_Curls	Lying Leg Curls		髋主导	LOAD	固定器械		2.5		0
+Lying_Machine_Squat	Lying Machine Squat		膝主导	LOAD	固定器械		2.5		0
+Lying_One-Arm_Lateral_Raise	Lying One-Arm Lateral Raise		垂直推	LOAD	哑铃		1		0
+Lying_Prone_Quadriceps	Lying Prone Quadriceps		膝主导	BODY			2.5		0
+Lying_Rear_Delt_Raise	Lying Rear Delt Raise		垂直推	LOAD	哑铃		1		0
+Lying_Supine_Dumbbell_Curl	Lying Supine Dumbbell Curl		其他	LOAD	哑铃		1		0
+Lying_T-Bar_Row	Lying T-Bar Row		上肢拉	LOAD	固定器械		2.5		0
+Lying_Triceps_Press	Lying Triceps Press		其他	BODY	曲杆		2.5		0
+Machine_Bench_Press	Machine Bench Press		水平推	LOAD	固定器械		2.5		0
+Machine_Bicep_Curl	Machine Bicep Curl		其他	LOAD	固定器械		2.5		0
+Machine_Preacher_Curls	Machine Preacher Curls		其他	LOAD	固定器械		2.5		0
+Machine_Shoulder_Military_Press	Machine Shoulder (Military) Press		垂直推	LOAD	固定器械		2.5		0
+Machine_Triceps_Extension	Machine Triceps Extension		其他	LOAD	固定器械		2.5		0
+Medicine_Ball_Chest_Pass	Medicine Ball Chest Pass		水平推	BODY	药球		2.5		0
+Medicine_Ball_Full_Twist	Medicine Ball Full Twist		核心	BODY	药球		2.5		0
+Medicine_Ball_Scoop_Throw	Medicine Ball Scoop Throw		垂直推	BODY	药球		2.5		0
+Middle_Back_Shrug	Middle Back Shrug		上肢拉	LOAD	哑铃		1		0
+Middle_Back_Stretch	Middle Back Stretch		上肢拉	BODY			2.5		0
+Mixed_Grip_Chin	Mixed Grip Chin		上肢拉	BODY	其他器材		2.5		0
+Monster_Walk	Monster Walk		其他	BODY	弹力带		2.5		0
+Mountain_Climbers	Mountain Climbers		膝主导	BODY			2.5		0
+Moving_Claw_Series	Moving Claw Series		髋主导	BODY			2.5		0
+Muscle_Snatch	Muscle Snatch		髋主导	LOAD	杠铃		2.5		0
+Muscle_Up	Muscle Up		上肢拉	BODY	其他器材		2.5		0
+Narrow_Stance_Hack_Squats	Narrow Stance Hack Squats		膝主导	LOAD	固定器械		2.5		0
+Narrow_Stance_Leg_Press	Narrow Stance Leg Press		膝主导	LOAD	固定器械		2.5		0
+Narrow_Stance_Squats	Narrow Stance Squats		膝主导	LOAD	杠铃		2.5		0
+Natural_Glute_Ham_Raise	Natural Glute Ham Raise		髋主导	BODY			2.5		0
+Neck-SMR	Neck-SMR		其他	BODY	其他器材		2.5		0
+Neck_Press	Neck Press		水平推	LOAD	杠铃		2.5		0
+Oblique_Crunches	Oblique Crunches		核心	BODY			2.5		0
+Oblique_Crunches_-_On_The_Floor	Oblique Crunches - On The Floor		核心	BODY			2.5		0
+Olympic_Squat	Olympic Squat		膝主导	LOAD	杠铃		2.5		0
+On-Your-Back_Quad_Stretch	On-Your-Back Quad Stretch		膝主导	BODY	其他器材		2.5		0
+On_Your_Side_Quad_Stretch	On Your Side Quad Stretch		膝主导	BODY			2.5		0
+One-Arm_Dumbbell_Row	One-Arm Dumbbell Row		上肢拉	LOAD	哑铃		1		0
+One-Arm_Flat_Bench_Dumbbell_Flye	One-Arm Flat Bench Dumbbell Flye		水平推	LOAD	哑铃		1		0
+One-Arm_High-Pulley_Cable_Side_Bends	One-Arm High-Pulley Cable Side Bends		核心	LOAD	龙门架		2.5		0
+One-Arm_Incline_Lateral_Raise	One-Arm Incline Lateral Raise		垂直推	LOAD	哑铃		1		0
+One-Arm_Kettlebell_Clean	One-Arm Kettlebell Clean		髋主导	LOAD	壶铃		2.5		0
+One-Arm_Kettlebell_Clean_and_Jerk	One-Arm Kettlebell Clean and Jerk		垂直推	LOAD	壶铃		2.5		0
+One-Arm_Kettlebell_Floor_Press	One-Arm Kettlebell Floor Press		水平推	LOAD	壶铃		2.5		0
+One-Arm_Kettlebell_Jerk	One-Arm Kettlebell Jerk		垂直推	LOAD	壶铃		2.5		0
+One-Arm_Kettlebell_Military_Press_To_The_Side	One-Arm Kettlebell Military Press To The Side		垂直推	LOAD	壶铃		2.5		0
+One-Arm_Kettlebell_Para_Press	One-Arm Kettlebell Para Press		垂直推	LOAD	壶铃		2.5		0
+One-Arm_Kettlebell_Push_Press	One-Arm Kettlebell Push Press		垂直推	LOAD	壶铃		2.5		0
+One-Arm_Kettlebell_Row	One-Arm Kettlebell Row		上肢拉	LOAD	壶铃		2.5		0
+One-Arm_Kettlebell_Snatch	One-Arm Kettlebell Snatch		垂直推	LOAD	壶铃		2.5		0
+One-Arm_Kettlebell_Split_Jerk	One-Arm Kettlebell Split Jerk		垂直推	LOAD	壶铃		2.5		0
+One-Arm_Kettlebell_Split_Snatch	One-Arm Kettlebell Split Snatch		垂直推	LOAD	壶铃		2.5		0
+One-Arm_Kettlebell_Swings	One-Arm Kettlebell Swings		髋主导	LOAD	壶铃		2.5		0
+One-Arm_Long_Bar_Row	One-Arm Long Bar Row		上肢拉	LOAD	杠铃		2.5		0
+One-Arm_Medicine_Ball_Slam	One-Arm Medicine Ball Slam		核心	BODY	药球		2.5		0
+One-Arm_Open_Palm_Kettlebell_Clean	One-Arm Open Palm Kettlebell Clean		髋主导	LOAD	壶铃		2.5		0
+One-Arm_Overhead_Kettlebell_Squats	One-Arm Overhead Kettlebell Squats		膝主导	LOAD	壶铃		2.5		0
+One-Arm_Side_Deadlift	One-Arm Side Deadlift		膝主导	LOAD	杠铃		2.5		0
+One-Arm_Side_Laterals	One-Arm Side Laterals		垂直推	LOAD	哑铃		1		0
+One-Legged_Cable_Kickback	One-Legged Cable Kickback		髋主导	LOAD	龙门架		2.5		0
+One_Arm_Against_Wall	One Arm Against Wall		上肢拉	BODY			2.5		0
+One_Arm_Chin-Up	One Arm Chin-Up		上肢拉	BODY	其他器材		2.5		0
+One_Arm_Dumbbell_Bench_Press	One Arm Dumbbell Bench Press		水平推	LOAD	哑铃		1		0
+One_Arm_Dumbbell_Preacher_Curl	One Arm Dumbbell Preacher Curl		其他	LOAD	哑铃		1		0
+One_Arm_Floor_Press	One Arm Floor Press		其他	LOAD	杠铃		2.5		0
+One_Arm_Lat_Pulldown	One Arm Lat Pulldown		上肢拉	LOAD	龙门架		2.5		0
+One_Arm_Pronated_Dumbbell_Triceps_Extension	One Arm Pronated Dumbbell Triceps Extension		其他	LOAD	哑铃		1		0
+One_Arm_Supinated_Dumbbell_Triceps_Extension	One Arm Supinated Dumbbell Triceps Extension		其他	LOAD	哑铃		1		0
+One_Half_Locust	One Half Locust		膝主导	BODY			2.5		0
+One_Handed_Hang	One Handed Hang		上肢拉	BODY	其他器材		2.5		0
+One_Knee_To_Chest	One Knee To Chest		髋主导	BODY			2.5		0
+One_Leg_Barbell_Squat	One Leg Barbell Squat		膝主导	LOAD	杠铃		2.5		0
+Open_Palm_Kettlebell_Clean	Open Palm Kettlebell Clean		髋主导	LOAD	壶铃		2.5		0
+Otis-Up	Otis-Up		核心	BODY	其他器材		2.5		0
+Overhead_Cable_Curl	Overhead Cable Curl		其他	LOAD	龙门架		2.5		0
+Overhead_Lat	Overhead Lat		上肢拉	BODY	其他器材		2.5		0
+Overhead_Slam	Overhead Slam		上肢拉	BODY	药球		2.5		0
+Overhead_Squat	Overhead Squat		膝主导	LOAD	杠铃		2.5		0
+Overhead_Stretch	Overhead Stretch		核心	BODY			2.5		0
+Overhead_Triceps	Overhead Triceps		其他	BODY			2.5		0
+Pallof_Press	Pallof Press		核心	LOAD	龙门架		2.5		0
+Pallof_Press_With_Rotation	Pallof Press With Rotation		核心	LOAD	龙门架		2.5		0
+Palms-Down_Dumbbell_Wrist_Curl_Over_A_Bench	Palms-Down Dumbbell Wrist Curl Over A Bench		其他	LOAD	哑铃		1		0
+Palms-Down_Wrist_Curl_Over_A_Bench	Palms-Down Wrist Curl Over A Bench		其他	LOAD	杠铃		2.5		0
+Palms-Up_Barbell_Wrist_Curl_Over_A_Bench	Palms-Up Barbell Wrist Curl Over A Bench		其他	LOAD	杠铃		2.5		0
+Palms-Up_Dumbbell_Wrist_Curl_Over_A_Bench	Palms-Up Dumbbell Wrist Curl Over A Bench		其他	LOAD	哑铃		1		0
+Parallel_Bar_Dip	Parallel Bar Dip		其他	BODY	其他器材		2.5		0
+Pelvic_Tilt_Into_Bridge	Pelvic Tilt Into Bridge		其他	BODY			2.5		0
+Peroneals-SMR	Peroneals-SMR		其他	BODY	泡沫轴		2.5		0
+Peroneals_Stretch	Peroneals Stretch		其他	BODY	其他器材		2.5		0
+Physioball_Hip_Bridge	Physioball Hip Bridge		髋主导	BODY	健身球		2.5		0
+Pin_Presses	Pin Presses		其他	LOAD	杠铃		2.5		0
+Piriformis-SMR	Piriformis-SMR		髋主导	BODY	泡沫轴		2.5		0
+Plank	Plank	平板支撑	核心	BODY			2.5		0
+Plate_Pinch	Plate Pinch		其他	BODY	其他器材		2.5		0
+Plate_Twist	Plate Twist		核心	BODY	其他器材		2.5		0
+Platform_Hamstring_Slides	Platform Hamstring Slides		髋主导	BODY	其他器材		2.5		0
+Plie_Dumbbell_Squat	Plie Dumbbell Squat		膝主导	LOAD	哑铃		1		0
+Plyo_Kettlebell_Pushups	Plyo Kettlebell Pushups		水平推	LOAD	壶铃		2.5		0
+Plyo_Push-up	Plyo Push-up		水平推	BODY			2.5		0
+Posterior_Tibialis_Stretch	Posterior Tibialis Stretch		其他	BODY	其他器材		2.5		0
+Power_Clean	Power Clean		髋主导	LOAD	杠铃		2.5		0
+Power_Clean_from_Blocks	Power Clean from Blocks		髋主导	LOAD	杠铃		2.5		0
+Power_Jerk	Power Jerk		膝主导	LOAD	杠铃		2.5		0
+Power_Partials	Power Partials		垂直推	LOAD	哑铃		1		0
+Power_Snatch	Power Snatch		髋主导	LOAD	杠铃		2.5		0
+Power_Snatch_from_Blocks	Power Snatch from Blocks		膝主导	LOAD	杠铃		2.5		0
+Power_Stairs	Power Stairs		髋主导	BODY	其他器材		2.5		0
+Preacher_Curl	Preacher Curl		其他	LOAD	杠铃		2.5		0
+Preacher_Hammer_Dumbbell_Curl	Preacher Hammer Dumbbell Curl		其他	LOAD	哑铃		1		0
+Press_Sit-Up	Press Sit-Up		核心	LOAD	杠铃		2.5		0
+Prone_Manual_Hamstring	Prone Manual Hamstring		髋主导	BODY			2.5		0
+Prowler_Sprint	Prowler Sprint		髋主导	CARDIO	其他器材		2.5		0
+Pull_Through	Pull Through		髋主导	LOAD	龙门架		2.5		0
+Pullups	Pullups	正握引体向上	上肢拉	BODY			2.5		0
+Push-Up_Wide	Push-Up Wide		水平推	BODY			2.5		0
+Push-Ups_-_Close_Triceps_Position	Push-Ups - Close Triceps Position		其他	BODY			2.5		0
+Push-Ups_With_Feet_Elevated	Push-Ups With Feet Elevated		水平推	BODY			2.5		0
+Push-Ups_With_Feet_On_An_Exercise_Ball	Push-Ups With Feet On An Exercise Ball		水平推	BODY	健身球		2.5		0
+Push_Press	Push Press		垂直推	LOAD	杠铃		2.5		0
+Push_Press_-_Behind_the_Neck	Push Press - Behind the Neck		垂直推	LOAD	杠铃		2.5		0
+Push_Up_to_Side_Plank	Push Up to Side Plank		水平推	BODY			2.5		0
+Pushups	Pushups	俯卧撑	水平推	BODY			2.5		0
+Pushups_Close_and_Wide_Hand_Positions	Pushups (Close and Wide Hand Positions)		水平推	BODY			2.5		0
+Pyramid	Pyramid		其他	BODY	健身球		2.5		0
+Quad_Stretch	Quad Stretch		膝主导	BODY	其他器材		2.5		0
+Quadriceps-SMR	Quadriceps-SMR		膝主导	BODY	泡沫轴		2.5		0
+Quick_Leap	Quick Leap		膝主导	BODY	其他器材		2.5		0
+Rack_Delivery	Rack Delivery		垂直推	LOAD	杠铃		2.5		0
+Rack_Pull_with_Bands	Rack Pull with Bands		其他	LOAD	杠铃		2.5		0
+Rack_Pulls	Rack Pulls		其他	LOAD	杠铃		2.5		0
+Rear_Leg_Raises	Rear Leg Raises		膝主导	BODY			2.5		0
+Recumbent_Bike	Recumbent Bike		膝主导	CARDIO	固定器械		2.5		0
+Return_Push_from_Stance	Return Push from Stance		垂直推	BODY	药球		2.5		0
+Reverse_Band_Bench_Press	Reverse Band Bench Press		其他	LOAD	杠铃		2.5		0
+Reverse_Band_Box_Squat	Reverse Band Box Squat		膝主导	LOAD	杠铃		2.5		0
+Reverse_Band_Deadlift	Reverse Band Deadlift		其他	LOAD	杠铃		2.5		0
+Reverse_Band_Power_Squat	Reverse Band Power Squat		膝主导	LOAD	杠铃		2.5		0
+Reverse_Band_Sumo_Deadlift	Reverse Band Sumo Deadlift		髋主导	LOAD	杠铃		2.5		0
+Reverse_Barbell_Curl	Reverse Barbell Curl		其他	LOAD	杠铃		2.5		0
+Reverse_Barbell_Preacher_Curls	Reverse Barbell Preacher Curls		其他	BODY	曲杆		2.5		0
+Reverse_Cable_Curl	Reverse Cable Curl		其他	LOAD	龙门架		2.5		0
+Reverse_Crunch	Reverse Crunch		核心	BODY			2.5		0
+Reverse_Flyes	Reverse Flyes		垂直推	LOAD	哑铃		1		0
+Reverse_Flyes_With_External_Rotation	Reverse Flyes With External Rotation		垂直推	LOAD	哑铃		1		0
+Reverse_Grip_Bent-Over_Rows	Reverse Grip Bent-Over Rows		上肢拉	LOAD	杠铃		2.5		0
+Reverse_Grip_Triceps_Pushdown	Reverse Grip Triceps Pushdown		其他	LOAD	龙门架		2.5		0
+Reverse_Hyperextension	Reverse Hyperextension		髋主导	LOAD	固定器械		2.5		0
+Reverse_Machine_Flyes	Reverse Machine Flyes		垂直推	LOAD	固定器械		2.5		0
+Reverse_Plate_Curls	Reverse Plate Curls		其他	BODY	其他器材		2.5		0
+Reverse_Triceps_Bench_Press	Reverse Triceps Bench Press		其他	LOAD	杠铃		2.5		0
+Rhomboids-SMR	Rhomboids-SMR		上肢拉	BODY	泡沫轴		2.5		0
+Rickshaw_Carry	Rickshaw Carry		其他	BODY	其他器材		2.5		0
+Rickshaw_Deadlift	Rickshaw Deadlift		膝主导	BODY	其他器材		2.5		0
+Ring_Dips	Ring Dips		其他	BODY	其他器材		2.5		0
+Rocket_Jump	Rocket Jump		膝主导	BODY			2.5		0
+Rocking_Standing_Calf_Raise	Rocking Standing Calf Raise		其他	LOAD	杠铃		2.5		0
+Rocky_Pull-Ups_Pulldowns	Rocky Pull-Ups/Pulldowns		上肢拉	BODY	其他器材		2.5		0
+Romanian_Deadlift	Romanian Deadlift		髋主导	LOAD	杠铃		2.5		0
+Romanian_Deadlift_from_Deficit	Romanian Deadlift from Deficit		髋主导	LOAD	杠铃		2.5		0
+Rope_Climb	Rope Climb		上肢拉	BODY	其他器材		2.5		0
+Rope_Crunch	Rope Crunch		核心	LOAD	龙门架		2.5		0
+Rope_Jumping	Rope Jumping		膝主导	CARDIO	其他器材		2.5		0
+Rope_Straight-Arm_Pulldown	Rope Straight-Arm Pulldown		上肢拉	LOAD	龙门架		2.5		0
+Round_The_World_Shoulder_Stretch	Round The World Shoulder Stretch		垂直推	BODY	其他器材		2.5		0
+Rowing_On_Water	Rowing, On Water		上肢拉	CARDIO	其他器材		2.5		0
+Rowing_Stationary	Rowing, Stationary		膝主导	CARDIO	固定器械		2.5		0
+Runners_Stretch	Runner's Stretch		髋主导	BODY			2.5		0
+Running_Treadmill	Running, Treadmill		膝主导	CARDIO	固定器械		2.5		0
+Russian_Twist	Russian Twist		核心	BODY			2.5		0
+Sandbag_Load	Sandbag Load		膝主导	BODY	其他器材		2.5		0
+Scapular_Pull-Up	Scapular Pull-Up		其他	BODY			2.5		0
+Scissor_Kick	Scissor Kick		核心	BODY			2.5		0
+Scissors_Jump	Scissors Jump		膝主导	BODY			2.5		0
+Seated_Band_Hamstring_Curl	Seated Band Hamstring Curl		髋主导	BODY	其他器材		2.5		0
+Seated_Barbell_Military_Press	Seated Barbell Military Press		垂直推	LOAD	杠铃		2.5		0
+Seated_Barbell_Twist	Seated Barbell Twist		核心	LOAD	杠铃		2.5		0
+Seated_Bent-Over_One-Arm_Dumbbell_Triceps_Extension	Seated Bent-Over One-Arm Dumbbell Triceps Extension		其他	LOAD	哑铃		1		0
+Seated_Bent-Over_Rear_Delt_Raise	Seated Bent-Over Rear Delt Raise		垂直推	LOAD	哑铃		1		0
+Seated_Bent-Over_Two-Arm_Dumbbell_Triceps_Extension	Seated Bent-Over Two-Arm Dumbbell Triceps Extension		其他	LOAD	哑铃		1		0
+Seated_Biceps	Seated Biceps		其他	BODY			2.5		0
+Seated_Cable_Rows	Seated Cable Rows		上肢拉	LOAD	龙门架		2.5		0
+Seated_Cable_Shoulder_Press	Seated Cable Shoulder Press		垂直推	LOAD	龙门架		2.5		0
+Seated_Calf_Raise	Seated Calf Raise		其他	LOAD	固定器械		2.5		0
+Seated_Calf_Stretch	Seated Calf Stretch		其他	BODY			2.5		0
+Seated_Close-Grip_Concentration_Barbell_Curl	Seated Close-Grip Concentration Barbell Curl		其他	LOAD	杠铃		2.5		0
+Seated_Dumbbell_Curl	Seated Dumbbell Curl		其他	LOAD	哑铃		1		0
+Seated_Dumbbell_Inner_Biceps_Curl	Seated Dumbbell Inner Biceps Curl		其他	LOAD	哑铃		1		0
+Seated_Dumbbell_Palms-Down_Wrist_Curl	Seated Dumbbell Palms-Down Wrist Curl		其他	LOAD	哑铃		1		0
+Seated_Dumbbell_Palms-Up_Wrist_Curl	Seated Dumbbell Palms-Up Wrist Curl		其他	LOAD	哑铃		1		0
+Seated_Dumbbell_Press	Seated Dumbbell Press		垂直推	LOAD	哑铃		1		0
+Seated_Flat_Bench_Leg_Pull-In	Seated Flat Bench Leg Pull-In		核心	BODY			2.5		0
+Seated_Floor_Hamstring_Stretch	Seated Floor Hamstring Stretch		髋主导	BODY			2.5		0
+Seated_Front_Deltoid	Seated Front Deltoid		垂直推	BODY			2.5		0
+Seated_Glute	Seated Glute		髋主导	BODY			2.5		0
+Seated_Good_Mornings	Seated Good Mornings		其他	LOAD	杠铃		2.5		0
+Seated_Hamstring	Seated Hamstring		髋主导	BODY			2.5		0
+Seated_Hamstring_and_Calf_Stretch	Seated Hamstring and Calf Stretch		髋主导	BODY	其他器材		2.5		0
+Seated_Head_Harness_Neck_Resistance	Seated Head Harness Neck Resistance		其他	BODY	其他器材		2.5		0
+Seated_Leg_Curl	Seated Leg Curl		髋主导	LOAD	固定器械		2.5		0
+Seated_Leg_Tucks	Seated Leg Tucks		核心	BODY			2.5		0
+Seated_One-Arm_Dumbbell_Palms-Down_Wrist_Curl	Seated One-Arm Dumbbell Palms-Down Wrist Curl		其他	LOAD	哑铃		1		0
+Seated_One-Arm_Dumbbell_Palms-Up_Wrist_Curl	Seated One-Arm Dumbbell Palms-Up Wrist Curl		其他	LOAD	哑铃		1		0
+Seated_One-arm_Cable_Pulley_Rows	Seated One-arm Cable Pulley Rows		上肢拉	LOAD	龙门架		2.5		0
+Seated_Overhead_Stretch	Seated Overhead Stretch		核心	BODY			2.5		0
+Seated_Palm-Up_Barbell_Wrist_Curl	Seated Palm-Up Barbell Wrist Curl		其他	LOAD	杠铃		2.5		0
+Seated_Palms-Down_Barbell_Wrist_Curl	Seated Palms-Down Barbell Wrist Curl		其他	LOAD	杠铃		2.5		0
+Seated_Side_Lateral_Raise	Seated Side Lateral Raise		垂直推	LOAD	哑铃		1		0
+Seated_Triceps_Press	Seated Triceps Press		其他	LOAD	哑铃		1		0
+Seated_Two-Arm_Palms-Up_Low-Pulley_Wrist_Curl	Seated Two-Arm Palms-Up Low-Pulley Wrist Curl		其他	LOAD	龙门架		2.5		0
+See-Saw_Press_Alternating_Side_Press	See-Saw Press (Alternating Side Press)		垂直推	LOAD	哑铃		1		0
+Shadow_Boxing	Shadow Boxing		垂直推	CARDIO			2.5		0
+Shotgun_Row	Shotgun Row		上肢拉	LOAD	龙门架		2.5		0
+Shoulder_Circles	Shoulder Circles		垂直推	BODY			2.5		0
+Shoulder_Press_-_With_Bands	Shoulder Press - With Bands		垂直推	BODY	弹力带		2.5		0
+Shoulder_Raise	Shoulder Raise		垂直推	BODY			2.5		0
+Shoulder_Stretch	Shoulder Stretch		垂直推	BODY			2.5		0
+Side-Lying_Floor_Stretch	Side-Lying Floor Stretch		上肢拉	BODY			2.5		0
+Side_Bridge	Side Bridge		核心	BODY			2.5		0
+Side_Hop-Sprint	Side Hop-Sprint		膝主导	BODY	其他器材		2.5		0
+Side_Jackknife	Side Jackknife		核心	BODY			2.5		0
+Side_Lateral_Raise	Side Lateral Raise		垂直推	LOAD	哑铃		1		0
+Side_Laterals_to_Front_Raise	Side Laterals to Front Raise		垂直推	LOAD	哑铃		1		0
+Side_Leg_Raises	Side Leg Raises		其他	BODY			2.5		0
+Side_Lying_Groin_Stretch	Side Lying Groin Stretch		其他	BODY			2.5		0
+Side_Neck_Stretch	Side Neck Stretch		其他	BODY			2.5		0
+Side_Standing_Long_Jump	Side Standing Long Jump		膝主导	BODY			2.5		0
+Side_To_Side_Chins	Side To Side Chins		上肢拉	BODY	其他器材		2.5		0
+Side_Wrist_Pull	Side Wrist Pull		垂直推	BODY			2.5		0
+Side_to_Side_Box_Shuffle	Side to Side Box Shuffle		膝主导	BODY	其他器材		2.5		0
+Single-Arm_Cable_Crossover	Single-Arm Cable Crossover		水平推	LOAD	龙门架		2.5		0
+Single-Arm_Linear_Jammer	Single-Arm Linear Jammer		垂直推	LOAD	杠铃		2.5		0
+Single-Arm_Push-Up	Single-Arm Push-Up		水平推	BODY			2.5		0
+Single-Cone_Sprint_Drill	Single-Cone Sprint Drill		膝主导	BODY	其他器材		2.5		0
+Single-Leg_High_Box_Squat	Single-Leg High Box Squat		膝主导	BODY	其他器材		2.5		0
+Single-Leg_Hop_Progression	Single-Leg Hop Progression		膝主导	BODY	其他器材		2.5		0
+Single-Leg_Lateral_Hop	Single-Leg Lateral Hop		膝主导	BODY	其他器材		2.5		0
+Single-Leg_Leg_Extension	Single-Leg Leg Extension		膝主导	LOAD	固定器械		2.5		0
+Single-Leg_Stride_Jump	Single-Leg Stride Jump		膝主导	BODY	其他器材		2.5		0
+Single_Dumbbell_Raise	Single Dumbbell Raise		垂直推	LOAD	哑铃		1		0
+Single_Leg_Butt_Kick	Single Leg Butt Kick		膝主导	BODY			2.5		0
+Single_Leg_Glute_Bridge	Single Leg Glute Bridge		髋主导	BODY			2.5		0
+Single_Leg_Push-off	Single Leg Push-off		膝主导	BODY	其他器材		2.5		0
+Sit-Up	Sit-Up		核心	BODY			2.5		0
+Sit_Squats	Sit Squats		膝主导	BODY			2.5		0
+Skating	Skating		膝主导	CARDIO	其他器材		2.5		0
+Sled_Drag_-_Harness	Sled Drag - Harness		膝主导	BODY	其他器材		2.5		0
+Sled_Overhead_Backward_Walk	Sled Overhead Backward Walk		垂直推	BODY	其他器材		2.5		0
+Sled_Overhead_Triceps_Extension	Sled Overhead Triceps Extension		其他	BODY	其他器材		2.5		0
+Sled_Push	Sled Push		膝主导	BODY	其他器材		2.5		0
+Sled_Reverse_Flye	Sled Reverse Flye		垂直推	BODY	其他器材		2.5		0
+Sled_Row	Sled Row		上肢拉	BODY	其他器材		2.5		0
+Sledgehammer_Swings	Sledgehammer Swings		核心	BODY	其他器材		2.5		0
+Smith_Incline_Shoulder_Raise	Smith Incline Shoulder Raise		垂直推	LOAD	杠铃		2.5		0
+Smith_Machine_Behind_the_Back_Shrug	Smith Machine Behind the Back Shrug		其他	LOAD	固定器械		2.5		0
+Smith_Machine_Bench_Press	Smith Machine Bench Press		水平推	LOAD	固定器械		2.5		0
+Smith_Machine_Bent_Over_Row	Smith Machine Bent Over Row		上肢拉	LOAD	固定器械		2.5		0
+Smith_Machine_Calf_Raise	Smith Machine Calf Raise		其他	LOAD	固定器械		2.5		0
+Smith_Machine_Close-Grip_Bench_Press	Smith Machine Close-Grip Bench Press		其他	LOAD	固定器械		2.5		0
+Smith_Machine_Decline_Press	Smith Machine Decline Press		水平推	LOAD	固定器械		2.5		0
+Smith_Machine_Hang_Power_Clean	Smith Machine Hang Power Clean		髋主导	LOAD	固定器械		2.5		0
+Smith_Machine_Hip_Raise	Smith Machine Hip Raise		核心	LOAD	固定器械		2.5		0
+Smith_Machine_Incline_Bench_Press	Smith Machine Incline Bench Press		水平推	LOAD	固定器械		2.5		0
+Smith_Machine_Leg_Press	Smith Machine Leg Press		膝主导	LOAD	固定器械		2.5		0
+Smith_Machine_One-Arm_Upright_Row	Smith Machine One-Arm Upright Row		垂直推	LOAD	固定器械		2.5		0
+Smith_Machine_Overhead_Shoulder_Press	Smith Machine Overhead Shoulder Press		垂直推	LOAD	固定器械		2.5		0
+Smith_Machine_Pistol_Squat	Smith Machine Pistol Squat		膝主导	LOAD	固定器械		2.5		0
+Smith_Machine_Reverse_Calf_Raises	Smith Machine Reverse Calf Raises		其他	LOAD	固定器械		2.5		0
+Smith_Machine_Squat	Smith Machine Squat		膝主导	LOAD	固定器械		2.5		0
+Smith_Machine_Stiff-Legged_Deadlift	Smith Machine Stiff-Legged Deadlift		髋主导	LOAD	固定器械		2.5		0
+Smith_Machine_Upright_Row	Smith Machine Upright Row		其他	LOAD	固定器械		2.5		0
+Smith_Single-Leg_Split_Squat	Smith Single-Leg Split Squat		膝主导	LOAD	固定器械		2.5		0
+Snatch	Snatch		膝主导	LOAD	杠铃		2.5		0
+Snatch_Balance	Snatch Balance		膝主导	LOAD	杠铃		2.5		0
+Snatch_Deadlift	Snatch Deadlift		髋主导	LOAD	杠铃		2.5		0
+Snatch_Pull	Snatch Pull		髋主导	LOAD	杠铃		2.5		0
+Snatch_Shrug	Snatch Shrug		其他	LOAD	杠铃		2.5		0
+Snatch_from_Blocks	Snatch from Blocks		膝主导	LOAD	杠铃		2.5		0
+Speed_Band_Overhead_Triceps	Speed Band Overhead Triceps		其他	BODY	弹力带		2.5		0
+Speed_Box_Squat	Speed Box Squat		膝主导	LOAD	杠铃		2.5		0
+Speed_Squats	Speed Squats		膝主导	LOAD	杠铃		2.5		0
+Spell_Caster	Spell Caster		核心	LOAD	哑铃		1		0
+Spider_Crawl	Spider Crawl		核心	BODY			2.5		0
+Spider_Curl	Spider Curl		其他	BODY	曲杆		2.5		0
+Spinal_Stretch	Spinal Stretch		上肢拉	BODY	其他器材		2.5		0
+Split_Clean	Split Clean		膝主导	LOAD	杠铃		2.5		0
+Split_Jerk	Split Jerk		膝主导	LOAD	杠铃		2.5		0
+Split_Jump	Split Jump		膝主导	BODY			2.5		0
+Split_Snatch	Split Snatch		髋主导	LOAD	杠铃		2.5		0
+Split_Squat_with_Dumbbells	Split Squat with Dumbbells		膝主导	LOAD	哑铃		1		0
+Split_Squats	Split Squats		髋主导	BODY			2.5		0
+Squat_Jerk	Squat Jerk		膝主导	LOAD	杠铃		2.5		0
+Squat_with_Bands	Squat with Bands		膝主导	LOAD	杠铃		2.5		0
+Squat_with_Chains	Squat with Chains		膝主导	LOAD	杠铃		2.5		0
+Squat_with_Plate_Movers	Squat with Plate Movers		膝主导	LOAD	杠铃		2.5		0
+Squats_-_With_Bands	Squats - With Bands		膝主导	BODY	弹力带		2.5		0
+Stairmaster	Stairmaster		膝主导	CARDIO	固定器械		2.5		0
+Standing_Alternating_Dumbbell_Press	Standing Alternating Dumbbell Press		垂直推	LOAD	哑铃		1		0
+Standing_Barbell_Calf_Raise	Standing Barbell Calf Raise		其他	LOAD	杠铃		2.5		0
+Standing_Barbell_Press_Behind_Neck	Standing Barbell Press Behind Neck		垂直推	LOAD	杠铃		2.5		0
+Standing_Bent-Over_One-Arm_Dumbbell_Triceps_Extension	Standing Bent-Over One-Arm Dumbbell Triceps Extension		其他	LOAD	哑铃		1		0
+Standing_Bent-Over_Two-Arm_Dumbbell_Triceps_Extension	Standing Bent-Over Two-Arm Dumbbell Triceps Extension		其他	LOAD	哑铃		1		0
+Standing_Biceps_Cable_Curl	Standing Biceps Cable Curl		其他	LOAD	龙门架		2.5		0
+Standing_Biceps_Stretch	Standing Biceps Stretch		其他	BODY	其他器材		2.5		0
+Standing_Bradford_Press	Standing Bradford Press		垂直推	LOAD	杠铃		2.5		0
+Standing_Cable_Chest_Press	Standing Cable Chest Press		水平推	LOAD	龙门架		2.5		0
+Standing_Cable_Lift	Standing Cable Lift		核心	LOAD	龙门架		2.5		0
+Standing_Cable_Wood_Chop	Standing Cable Wood Chop		核心	LOAD	龙门架		2.5		0
+Standing_Calf_Raises	Standing Calf Raises		其他	LOAD	固定器械		2.5		0
+Standing_Concentration_Curl	Standing Concentration Curl		其他	LOAD	哑铃		1		0
+Standing_Dumbbell_Calf_Raise	Standing Dumbbell Calf Raise		其他	LOAD	哑铃		1		0
+Standing_Dumbbell_Press	Standing Dumbbell Press		垂直推	LOAD	哑铃		1		0
+Standing_Dumbbell_Reverse_Curl	Standing Dumbbell Reverse Curl		其他	LOAD	哑铃		1		0
+Standing_Dumbbell_Straight-Arm_Front_Delt_Raise_Above_Head	Standing Dumbbell Straight-Arm Front Delt Raise Above Head		垂直推	LOAD	哑铃		1		0
+Standing_Dumbbell_Triceps_Extension	Standing Dumbbell Triceps Extension		其他	LOAD	哑铃		1		0
+Standing_Dumbbell_Upright_Row	Standing Dumbbell Upright Row		其他	LOAD	哑铃		1		0
+Standing_Elevated_Quad_Stretch	Standing Elevated Quad Stretch		膝主导	BODY	其他器材		2.5		0
+Standing_Front_Barbell_Raise_Over_Head	Standing Front Barbell Raise Over Head		垂直推	LOAD	杠铃		2.5		0
+Standing_Gastrocnemius_Calf_Stretch	Standing Gastrocnemius Calf Stretch		其他	BODY	其他器材		2.5		0
+Standing_Hamstring_and_Calf_Stretch	Standing Hamstring and Calf Stretch		髋主导	BODY	其他器材		2.5		0
+Standing_Hip_Circles	Standing Hip Circles		其他	BODY			2.5		0
+Standing_Hip_Flexors	Standing Hip Flexors		膝主导	BODY			2.5		0
+Standing_Inner-Biceps_Curl	Standing Inner-Biceps Curl		其他	LOAD	哑铃		1		0
+Standing_Lateral_Stretch	Standing Lateral Stretch		核心	BODY			2.5		0
+Standing_Leg_Curl	Standing Leg Curl		髋主导	LOAD	固定器械		2.5		0
+Standing_Long_Jump	Standing Long Jump		膝主导	BODY			2.5		0
+Standing_Low-Pulley_Deltoid_Raise	Standing Low-Pulley Deltoid Raise		垂直推	LOAD	龙门架		2.5		0
+Standing_Low-Pulley_One-Arm_Triceps_Extension	Standing Low-Pulley One-Arm Triceps Extension		其他	LOAD	龙门架		2.5		0
+Standing_Military_Press	Standing Military Press		垂直推	LOAD	杠铃		2.5		0
+Standing_Olympic_Plate_Hand_Squeeze	Standing Olympic Plate Hand Squeeze		其他	BODY	其他器材		2.5		0
+Standing_One-Arm_Cable_Curl	Standing One-Arm Cable Curl		其他	LOAD	龙门架		2.5		0
+Standing_One-Arm_Dumbbell_Curl_Over_Incline_Bench	Standing One-Arm Dumbbell Curl Over Incline Bench		其他	LOAD	哑铃		1		0
+Standing_One-Arm_Dumbbell_Triceps_Extension	Standing One-Arm Dumbbell Triceps Extension		其他	LOAD	哑铃		1		0
+Standing_Overhead_Barbell_Triceps_Extension	Standing Overhead Barbell Triceps Extension		其他	LOAD	杠铃		2.5		0
+Standing_Palm-In_One-Arm_Dumbbell_Press	Standing Palm-In One-Arm Dumbbell Press		垂直推	LOAD	哑铃		1		0
+Standing_Palms-In_Dumbbell_Press	Standing Palms-In Dumbbell Press		垂直推	LOAD	哑铃		1		0
+Standing_Palms-Up_Barbell_Behind_The_Back_Wrist_Curl	Standing Palms-Up Barbell Behind The Back Wrist Curl		其他	LOAD	杠铃		2.5		0
+Standing_Pelvic_Tilt	Standing Pelvic Tilt		其他	BODY			2.5		0
+Standing_Rope_Crunch	Standing Rope Crunch		核心	LOAD	龙门架		2.5		0
+Standing_Soleus_And_Achilles_Stretch	Standing Soleus And Achilles Stretch		其他	BODY			2.5		0
+Standing_Toe_Touches	Standing Toe Touches		髋主导	BODY			2.5		0
+Standing_Towel_Triceps_Extension	Standing Towel Triceps Extension		其他	BODY			2.5		0
+Standing_Two-Arm_Overhead_Throw	Standing Two-Arm Overhead Throw		垂直推	BODY	药球		2.5		0
+Star_Jump	Star Jump		膝主导	BODY			2.5		0
+Step-up_with_Knee_Raise	Step-up with Knee Raise		髋主导	BODY			2.5		0
+Step_Mill	Step Mill		膝主导	CARDIO	固定器械		2.5		0
+Stiff-Legged_Barbell_Deadlift	Stiff-Legged Barbell Deadlift		髋主导	LOAD	杠铃		2.5		0
+Stiff-Legged_Dumbbell_Deadlift	Stiff-Legged Dumbbell Deadlift		髋主导	LOAD	哑铃		1		0
+Stiff_Leg_Barbell_Good_Morning	Stiff Leg Barbell Good Morning		其他	LOAD	杠铃		2.5		0
+Stomach_Vacuum	Stomach Vacuum		核心	BODY			2.5		0
+Straight-Arm_Dumbbell_Pullover	Straight-Arm Dumbbell Pullover		水平推	LOAD	哑铃		1		0
+Straight-Arm_Pulldown	Straight-Arm Pulldown		上肢拉	LOAD	龙门架		2.5		0
+Straight_Bar_Bench_Mid_Rows	Straight Bar Bench Mid Rows		上肢拉	LOAD	杠铃		2.5		0
+Straight_Raises_on_Incline_Bench	Straight Raises on Incline Bench		垂直推	LOAD	杠铃		2.5		0
+Stride_Jump_Crossover	Stride Jump Crossover		膝主导	BODY	其他器材		2.5		0
+Sumo_Deadlift	Sumo Deadlift		髋主导	LOAD	杠铃		2.5		0
+Sumo_Deadlift_with_Bands	Sumo Deadlift with Bands		髋主导	LOAD	杠铃		2.5		0
+Sumo_Deadlift_with_Chains	Sumo Deadlift with Chains		髋主导	LOAD	杠铃		2.5		0
+Superman	Superman		其他	BODY			2.5		0
+Supine_Chest_Throw	Supine Chest Throw		其他	BODY	药球		2.5		0
+Supine_One-Arm_Overhead_Throw	Supine One-Arm Overhead Throw		核心	BODY	药球		2.5		0
+Supine_Two-Arm_Overhead_Throw	Supine Two-Arm Overhead Throw		核心	BODY	药球		2.5		0
+Suspended_Fallout	Suspended Fallout		核心	BODY	其他器材		2.5		0
+Suspended_Push-Up	Suspended Push-Up		水平推	BODY	其他器材		2.5		0
+Suspended_Reverse_Crunch	Suspended Reverse Crunch		核心	BODY	其他器材		2.5		0
+Suspended_Row	Suspended Row		上肢拉	BODY	其他器材		2.5		0
+Suspended_Split_Squat	Suspended Split Squat		膝主导	BODY	其他器材		2.5		0
+Svend_Press	Svend Press		水平推	BODY	其他器材		2.5		0
+Swimming_Backstroke	Swimming, Backstroke		上肢拉	CARDIO	其他器材		2.5		0
+Swimming_Breaststroke	Swimming, Breaststroke		水平推	CARDIO	其他器材		2.5		0
+Swimming_Butterfly	Swimming, Butterfly		上肢拉	CARDIO	其他器材		2.5		0
+Swimming_Freestyle	Swimming, Freestyle		上肢拉	CARDIO	其他器材		2.5		0
+T-Bar_Row_with_Handle	T-Bar Row with Handle		上肢拉	LOAD	杠铃		2.5		0
+Tate_Press	Tate Press		其他	LOAD	哑铃		1		0
+The_Straddle	The Straddle		髋主导	BODY			2.5		0
+Thigh_Abductor	Thigh Abductor		其他	LOAD	固定器械		2.5		0
+Thigh_Adductor	Thigh Adductor		其他	LOAD	固定器械		2.5		0
+Tire_Flip	Tire Flip		膝主导	BODY	其他器材		2.5		0
+Toe_Touchers	Toe Touchers		核心	BODY			2.5		0
+Torso_Rotation	Torso Rotation		核心	BODY	健身球		2.5		0
+Trail_Running_Walking	Trail Running/Walking		膝主导	CARDIO			2.5		0
+Trap_Bar_Deadlift	Trap Bar Deadlift		膝主导	BODY	其他器材		2.5		0
+Tricep_Dumbbell_Kickback	Tricep Dumbbell Kickback		其他	LOAD	哑铃		1		0
+Tricep_Side_Stretch	Tricep Side Stretch		其他	BODY			2.5		0
+Triceps_Overhead_Extension_with_Rope	Triceps Overhead Extension with Rope		其他	LOAD	龙门架		2.5		0
+Triceps_Pushdown	Triceps Pushdown		其他	LOAD	龙门架		2.5		0
+Triceps_Pushdown_-_Rope_Attachment	Triceps Pushdown - Rope Attachment		其他	LOAD	龙门架		2.5		0
+Triceps_Pushdown_-_V-Bar_Attachment	Triceps Pushdown - V-Bar Attachment		其他	LOAD	龙门架		2.5		0
+Triceps_Stretch	Triceps Stretch		其他	BODY			2.5		0
+Tuck_Crunch	Tuck Crunch		核心	BODY			2.5		0
+Two-Arm_Dumbbell_Preacher_Curl	Two-Arm Dumbbell Preacher Curl		其他	LOAD	哑铃		1		0
+Two-Arm_Kettlebell_Clean	Two-Arm Kettlebell Clean		垂直推	LOAD	壶铃		2.5		0
+Two-Arm_Kettlebell_Jerk	Two-Arm Kettlebell Jerk		垂直推	LOAD	壶铃		2.5		0
+Two-Arm_Kettlebell_Military_Press	Two-Arm Kettlebell Military Press		垂直推	LOAD	壶铃		2.5		0
+Two-Arm_Kettlebell_Row	Two-Arm Kettlebell Row		上肢拉	LOAD	壶铃		2.5		0
+Underhand_Cable_Pulldowns	Underhand Cable Pulldowns		上肢拉	LOAD	龙门架		2.5		0
+Upper_Back-Leg_Grab	Upper Back-Leg Grab		髋主导	BODY			2.5		0
+Upper_Back_Stretch	Upper Back Stretch		上肢拉	BODY			2.5		0
+Upright_Barbell_Row	Upright Barbell Row		垂直推	LOAD	杠铃		2.5		0
+Upright_Cable_Row	Upright Cable Row		其他	LOAD	龙门架		2.5		0
+Upright_Row_-_With_Bands	Upright Row - With Bands		其他	BODY	弹力带		2.5		0
+Upward_Stretch	Upward Stretch		垂直推	BODY			2.5		0
+V-Bar_Pulldown	V-Bar Pulldown		上肢拉	LOAD	龙门架		2.5		0
+V-Bar_Pullup	V-Bar Pullup		上肢拉	BODY			2.5		0
+Vertical_Swing	Vertical Swing		髋主导	LOAD	哑铃		1		0
+Walking_Treadmill	Walking, Treadmill		膝主导	CARDIO	固定器械		2.5		0
+Weighted_Ball_Hyperextension	Weighted Ball Hyperextension		其他	BODY	健身球		2.5		0
+Weighted_Ball_Side_Bend	Weighted Ball Side Bend		核心	BODY	健身球		2.5		0
+Weighted_Bench_Dip	Weighted Bench Dip		其他	BODY	其他器材		2.5		0
+Weighted_Crunches	Weighted Crunches		核心	BODY	药球		2.5		0
+Weighted_Jump_Squat	Weighted Jump Squat		膝主导	LOAD	杠铃		2.5		0
+Weighted_Pull_Ups	Weighted Pull Ups		上肢拉	BODY	其他器材		2.5		0
+Weighted_Sissy_Squat	Weighted Sissy Squat		膝主导	LOAD	杠铃		2.5		0
+Weighted_Sit-Ups_-_With_Bands	Weighted Sit-Ups - With Bands		核心	BODY	其他器材		2.5		0
+Weighted_Squat	Weighted Squat		膝主导	BODY	其他器材		2.5		0
+Wide-Grip_Barbell_Bench_Press	Wide-Grip Barbell Bench Press		水平推	LOAD	杠铃		2.5		0
+Wide-Grip_Decline_Barbell_Bench_Press	Wide-Grip Decline Barbell Bench Press		水平推	LOAD	杠铃		2.5		0
+Wide-Grip_Decline_Barbell_Pullover	Wide-Grip Decline Barbell Pullover		水平推	LOAD	杠铃		2.5		0
+Wide-Grip_Lat_Pulldown	Wide-Grip Lat Pulldown		上肢拉	LOAD	龙门架		2.5		0
+Wide-Grip_Pulldown_Behind_The_Neck	Wide-Grip Pulldown Behind The Neck		上肢拉	LOAD	龙门架		2.5		0
+Wide-Grip_Rear_Pull-Up	Wide-Grip Rear Pull-Up		上肢拉	BODY			2.5		0
+Wide-Grip_Standing_Barbell_Curl	Wide-Grip Standing Barbell Curl		其他	LOAD	杠铃		2.5		0
+Wide_Stance_Barbell_Squat	Wide Stance Barbell Squat		膝主导	LOAD	杠铃		2.5		0
+Wide_Stance_Stiff_Legs	Wide Stance Stiff Legs		髋主导	LOAD	杠铃		2.5		0
+Wind_Sprints	Wind Sprints		核心	BODY			2.5		0
+Windmills	Windmills		其他	BODY			2.5		0
+Worlds_Greatest_Stretch	World's Greatest Stretch		髋主导	BODY			2.5		0
+Wrist_Circles	Wrist Circles		其他	BODY			2.5		0
+Wrist_Roller	Wrist Roller		其他	BODY	其他器材		2.5		0
+Wrist_Rotations_with_Straight_Bar	Wrist Rotations with Straight Bar		其他	LOAD	杠铃		2.5		0
+Yoke_Walk	Yoke Walk		膝主导	BODY	其他器材		2.5		0
+Zercher_Squats	Zercher Squats		膝主导	LOAD	杠铃		2.5		0
+Zottman_Curl	Zottman Curl		其他	LOAD	哑铃		1		0
+Zottman_Preacher_Curl	Zottman Preacher Curl		其他	LOAD	哑铃		1		0

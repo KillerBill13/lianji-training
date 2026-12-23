@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">练迹</string>
+    <string name="notif_channel_control">训练控制器</string>
+    <string name="notif_channel_cue">休息结束与间歇切换</string>
+</resources>
