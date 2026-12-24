@@ -1,21 +1,30 @@
-# Add project specific ProGuard rules here.
-# You can control the set of applied configuration files using the
-# proguardFiles setting in build.gradle.
-#
-# For more details, see
-#   http://developer.android.com/guide/developing/tools/proguard.html
+# Keep line numbers and obfuscated source file names for crash stack trace readability.
+-keepattributes SourceFile,LineNumberTable
+-renamesourcefileattribute SourceFile
 
-# If your project uses WebView with JS, uncomment the following
-# and specify the fully qualified class name to the JavaScript interface
-# class:
-#-keepclassmembers class fqcn.of.javascript.interface.for.webview {
-#   public *;
-#}
+# Preserve kotlinx.serialization metadata, generated serializers, and @Serializable models.
+-keepattributes *Annotation*,InnerClasses,Signature
+-dontnote kotlinx.serialization.AnnotationsKt
 
-# Uncomment this to preserve the line number information for
-# debugging stack traces.
-#-keepattributes SourceFile,LineNumberTable
+-keepclassmembers class kotlinx.serialization.json.** {
+    *** Companion;
+}
+-keepclasseswithmembers class kotlinx.serialization.json.** {
+    kotlinx.serialization.KSerializer serializer(...);
+}
 
-# If you keep the line number information, uncomment this to
-# hide the original source file name.
-#-renamesourcefileattribute SourceFile
+# Keep generated serializers and companion accessors for app data models (cn.lianji.*).
+-keep,includedescriptorclasses class cn.lianji.**$$serializer { *; }
+-keepclassmembers class cn.lianji.** {
+    *** Companion;
+}
+-keepclasseswithmembers class cn.lianji.** {
+    kotlinx.serialization.KSerializer serializer(...);
+}
+-keepclassmembers enum cn.lianji.** {
+    public static **[] values();
+    public static ** valueOf(java.lang.String);
+}
+
+# Preserve Compose & Android framework annotations cleanly under R8 full mode.
+-dontwarn kotlin.Metadata
