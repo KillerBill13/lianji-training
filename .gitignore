@@ -57,3 +57,28 @@ venv/
 # Note: keep sources/, tools/, and app/src/main/assets/*.json tracked.
 app/src/main/assets/exercises/
 !.env.example
+
+# Temporary files and logs
+*.log
+*.tmp
+*.temp
+*.bak
+*.cache
+.cache/
+.tmp/
+tmp/
+temp/
+logs/
+
+# Test and coverage artifacts
+.coverage
+htmlcov/
+
+# Java compiled files
+*.class
+
+# Additional signing keys
+*.pfx
+
+# Node.js dependencies
+node_modules/
