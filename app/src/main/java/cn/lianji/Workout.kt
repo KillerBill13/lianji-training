@@ -22,6 +22,7 @@ import kotlinx.coroutines.*
 import kotlinx.serialization.encodeToString
 import java.time.LocalDate
 import kotlin.math.*
+import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.font.FontWeight
 
@@ -130,8 +131,8 @@ fun Book.summary(r:SetEntry):String {
         Model.pace(candidate)?.let{Note("整组均值 "+fmt(it)+" 秒/次 · "+(estimate.tempo?.let{v->
             "较可比组"+if(v>0)"慢 "+fmt(v*100)+"%" else "快 "+fmt(-v*100)+"%"
         }?:"暂无可比组"))}
-        if(estimate.effort!=null && candidate.rpe==null)Note("个人节奏推测难度 "+fmt(estimate.effort,1)+" · 低置信")
-        if(estimate.relative!=null)Note("速度估计相对负荷 "+fmt(estimate.relative,1)+"% · 以个人标定为准")
+        if(estimate.effort!=null && candidate.rpe==null)Note("节奏参考难度 "+fmt(estimate.effort,1))
+        if(estimate.relative!=null)Note("估算相对负荷 "+fmt(estimate.relative,1)+"%")
         else if(m.mode==Mode.LOAD)Note("未取得有效标定速度，无法给出最大单次重量百分比。")
         TextButton(onClick={expanded=!expanded}){Text(if(expanded)"收起可选项 ▴" else "可选数据 ▾")}
         if(expanded) {
@@ -152,6 +153,7 @@ fun Book.summary(r:SetEntry):String {
     var panel by remember {mutableStateOf("")}
     var expanded by remember(a.id){mutableIntStateOf(-1)}
     var note by rememberSaveable(a.id){mutableStateOf(a.note)}
+    var showImage by rememberSaveable { mutableStateOf(true) }
     val b=s.book
     val active by app.foreground.collectAsStateWithLifecycle()
     val m=b.moves.getValue(a.rx.id)
@@ -165,8 +167,16 @@ fun Book.summary(r:SetEntry):String {
     Column(Modifier.fillMaxSize().padding(top=12.dp),verticalArrangement=Arrangement.spacedBy(10.dp)) {
         Boxed {
             ClockPanel(a)
-            Text(m.title+" · 已做 "+a.count(a.index)+"/"+a.rx.sets)
+            Row(Modifier.fillMaxWidth(),verticalAlignment=Alignment.CenterVertically,horizontalArrangement=Arrangement.SpaceBetween) {
+                Text(m.title+" · 已做 "+a.count(a.index)+"/"+a.rx.sets,Modifier.weight(1f),style=MaterialTheme.typography.titleMedium,fontWeight=FontWeight.Medium)
+                TextButton(onClick={showImage=!showImage},modifier=Modifier.heightIn(min=48.dp).testTag("workout_toggle_image_button")) {
+                    Text(if(showImage)"收起图示" else "查看图示")
+                }
+            }
             Note(b.dose(a.rx))
+            AnimatedVisibility(visible=showImage) {
+                ExerciseFrameViewer(moveId=m.id,title=m.title,compact=true)
+            }
             if(!active && a.running)Note("后台服务未运行，请保持前台或检查设置。")
             if(a.running) {
                 if(a.autoLeft==0)MainButton(if(work)"结束动作" else "开始动作",modifier=Modifier.testTag("workout_primary_button")){

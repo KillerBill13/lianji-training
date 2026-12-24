@@ -22,7 +22,18 @@ import kotlinx.coroutines.*
 import kotlinx.serialization.encodeToString
 import java.time.LocalDate
 import kotlin.math.*
+import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.outlined.SwapHoriz
+import androidx.compose.material.icons.outlined.Visibility
+import androidx.compose.material.icons.outlined.VisibilityOff
+import androidx.compose.material.icons.rounded.Restore
+import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextDecoration
+import androidx.compose.ui.text.style.TextOverflow
 
 fun List<String>.toggle(x:String)=if(x in this)this-x else this+x
 @Composable fun Picker(app:Lianji,b:Book,id:String,close:()->Unit,select:(Move)->Unit) {
@@ -34,9 +45,10 @@ fun List<String>.toggle(x:String)=if(x in this)this-x else this+x
     var gear by remember{mutableStateOf("")}
     var risk by remember{mutableStateOf("")}
     var step by remember{mutableStateOf("2.5")}
+    var preview by remember{mutableStateOf<Move?>(null)}
     Popup("动作库",close) {
         Field("搜索动作、肌群、器材或英文别名",q){q=it}
-        Note("优先列出同类动作。最多显示 60 条，请输入关键词缩小范围。替换不会沿用其他动作的重量。")
+        Note("优先展示同类动作，点按图标或右侧按钮可查看示范图与要点。")
         Action(if(custom)"收起" else "自建动作"){custom=!custom}
         if(custom) {
             Field("中文名称",name){name=it}
@@ -52,10 +64,47 @@ fun List<String>.toggle(x:String)=if(x in this)this-x else this+x
             }}
         }
         val options=remember(b,id,q){b.choices(id,q)}
-        if(options.isEmpty())Note("没有匹配，可核对器材限制或先导入动作库。")
+        if(options.isEmpty())Note("未找到匹配动作，可调整筛选或器材限制后重试。")
         options.forEach{m->
-            TextButton(onClick={select(m)}) {Text(m.title+" · "+m.mode.label()+" · "+m.gear.ifEmpty{listOf("徒手")}.joinToString("、"))}
+            Row(
+                Modifier.fillMaxWidth().heightIn(min=58.dp),
+                verticalAlignment=Alignment.CenterVertically,
+                horizontalArrangement=Arrangement.spacedBy(10.dp)
+            ) {
+                MoveIconBadge(
+                    move=m,
+                    size=44.dp,
+                    modifier=Modifier.testTag("picker_icon_${m.id}"),
+                    onClick={preview=m}
+                )
+                Column(
+                    Modifier
+                        .weight(1f)
+                        .heightIn(min=48.dp)
+                        .clickable { select(m) }
+                        .padding(vertical=4.dp),
+                    verticalArrangement=Arrangement.Center
+                ) {
+                    Text(m.title,style=MaterialTheme.typography.bodyMedium,fontWeight=FontWeight.Medium,maxLines=2,overflow=TextOverflow.Ellipsis)
+                    Note(m.mode.label()+" · "+m.gear.ifEmpty{listOf("徒手")}.joinToString("、"))
+                }
+                IconButton(
+                    onClick={preview=m},
+                    modifier=Modifier.testTag("picker_preview_${m.id}")
+                ) {
+                    Icon(Icons.Outlined.Visibility,contentDescription="查看${m.title}示范图与要点")
+                }
+            }
+            HorizontalDivider(color=MaterialTheme.colorScheme.outline.copy(alpha=0.14f))
         }
+    }
+    preview?.let { m ->
+        ExercisePreviewDialog(
+            move=m,
+            close={preview=null},
+            actionLabel="选用此动作",
+            onAction={select(m);preview=null}
+        )
     }
 }
 @Composable fun Condition(app:Lianji,b:Book,close:()->Unit) {
@@ -74,7 +123,7 @@ fun List<String>.toggle(x:String)=if(x in this)this-x else this+x
         b.moves.values.flatMap{it.gear}.distinct().sorted().chunked(2).forEach { group->
             Line {group.forEach{x->FilterChip(x in gear,{gear=gear.toggle(x)},{Text(x)})}}
         }
-        Note("只影响今天。很累时先跳过间歇和测试，有不适时先跳过测试。标记不适后，涉及相关部位或缺少关节信息的动作先跳过。替换建议不代表安全许可。")
+        Note("仅影响今天：很累时跳过间歇与测试，标记不适后将自动跳过相关部位的动作。")
         MainButton("应用到今天"){app.book{it.copy(stateDay=d,unavailable=gear,pain=pain,fatigue=fatigue)};close()}
     }
 }
@@ -151,41 +200,122 @@ fun List<String>.toggle(x:String)=if(x in this)this-x else this+x
     var panel by remember{mutableStateOf("")}
     var replace by remember{mutableIntStateOf(-1)}
     var permission by remember{mutableIntStateOf(0)}
+    var preview by remember{mutableStateOf<Move?>(null)}
     val weekly=s.logs.count{ it.day in (d-LocalDate.now().dayOfWeek.value+1)..d }
-    LazyColumn(contentPadding=PaddingValues(top=12.dp,bottom=24.dp),verticalArrangement=Arrangement.spacedBy(12.dp)) {
+    val activeItems=remember(draft){draft.items.filter{!it.skip}}
+    val estimatedMin=remember(b,draft){estimateMinutes(b,draft)}
+    val totalSets=remember(activeItems){activeItems.sumOf{it.sets}}
+    val hero=remember(b.palette){heroTheme(b)}
+    LazyColumn(contentPadding=PaddingValues(top=12.dp,bottom=24.dp),verticalArrangement=Arrangement.spacedBy(10.dp)) {
         item {
-            LianjiHero(date(d)+" · 本周 "+weekly+" / "+b.plan().weekly+" 次")
+            TodayHeroCard(
+                eyebrow=slot.plan.title+" · "+slot.label,
+                title=draft.title,
+                estimatedMinutes=estimatedMin,
+                exerciseCount=activeItems.size,
+                totalSets=totalSets,
+                canStart=activeItems.isNotEmpty(),
+                hasItems=draft.items.isNotEmpty(),
+                hero=hero,
+                onStart={
+                    val targets=draft.copy(items=draft.items.map{x->
+                        if(b.moves.getValue(x.id).mode.timed && x.limit==0)x.copy(limit=x.lo) else x
+                    })
+                    app.startSession(targets,slot.plan.title,slot.label)
+                }
+            )
         }
         item {
-            Boxed {
-                Note(slot.plan.title+" · "+slot.label)
-                Head(draft.title)
-                if(draft.items.isNotEmpty()) {
-                    MainButton("开始训练",draft.items.any{!it.skip},Modifier.testTag("start_workout_button")){
-                        val targets=draft.copy(items=draft.items.map{x->
-                            if(b.moves.getValue(x.id).mode.timed && x.limit==0)x.copy(limit=x.lo) else x
-                        })
-                        app.startSession(targets,slot.plan.title,slot.label)
-                    }
-                } else Note("今天没有安排动作。在计划中选择示例、导入计划或编辑当天。")
-                Line{
-                    Action("今日状态",modifier=Modifier.testTag("today_condition_button")){panel="condition"}
-                    Action("编辑今天",modifier=Modifier.testTag("today_edit_button")){panel="edit"}
-                    Action("快速补记",modifier=Modifier.testTag("today_quick_button")){panel="quick"}
+            TodayQuickActionBar(
+                onCondition={panel="condition"},
+                onEdit={panel="edit"},
+                onQuick={panel="quick"}
+            )
+        }
+        if(draft.items.isNotEmpty()) {
+            item {
+                Row(
+                    Modifier.fillMaxWidth().padding(top=4.dp,start=2.dp,end=2.dp),
+                    horizontalArrangement=Arrangement.SpaceBetween,
+                    verticalAlignment=Alignment.CenterVertically
+                ) {
+                    Text("今日动作",style=MaterialTheme.typography.titleSmall,fontWeight=FontWeight.SemiBold)
+                    Note(date(d)+" · 本周 "+weekly+" / "+b.plan().weekly+" 次")
                 }
             }
         }
         itemsIndexed(draft.items){i,x->
-            Boxed{
-                val m=b.moves.getValue(x.id)
-                Text(m.title+" · "+b.dose(x))
-                if(m.note.isNotBlank())Note(m.note)
-                Line{Action("替换"){replace=i};Action(if(x.skip)"恢复" else "跳过",!x.skip || !b.blocked(m)){
-                    draft=draft.copy(items=draft.items.at(i,x.copy(skip=!x.skip)))
-                }}
+            val m=b.moves.getValue(x.id)
+            Surface(
+                shape=RoundedCornerShape(14.dp),
+                color=MaterialTheme.colorScheme.surface,
+                border=BorderStroke(1.dp,MaterialTheme.colorScheme.outline.copy(alpha=0.14f)),
+                modifier=Modifier.fillMaxWidth()
+            ) {
+                Row(
+                    Modifier.fillMaxWidth().padding(start=10.dp,end=2.dp,top=6.dp,bottom=6.dp),
+                    verticalAlignment=Alignment.CenterVertically,
+                    horizontalArrangement=Arrangement.spacedBy(10.dp)
+                ) {
+                    MoveIconBadge(
+                        move=m,
+                        size=44.dp,
+                        dimmed=x.skip,
+                        modifier=Modifier.testTag("today_icon_${m.id}"),
+                        onClick={preview=m}
+                    )
+                    Column(
+                        Modifier.weight(1f).clickable{preview=m}.padding(vertical=2.dp),
+                        verticalArrangement=Arrangement.spacedBy(2.dp)
+                    ) {
+                        Text(
+                            text=m.title,
+                            style=MaterialTheme.typography.titleSmall.copy(
+                                fontWeight=FontWeight.SemiBold,
+                                textDecoration=if(x.skip)TextDecoration.LineThrough else TextDecoration.None
+                            ),
+                            color=MaterialTheme.colorScheme.onSurface.copy(alpha=if(x.skip)0.55f else 1f),
+                            maxLines=1,
+                            overflow=TextOverflow.Ellipsis
+                        )
+                        Text(
+                            text=b.dose(x),
+                            style=MaterialTheme.typography.bodySmall,
+                            color=MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha=if(x.skip)0.6f else 1f),
+                            maxLines=2,
+                            overflow=TextOverflow.Ellipsis
+                        )
+                    }
+                    Row(verticalAlignment=Alignment.CenterVertically) {
+                        IconButton(
+                            onClick={replace=i},
+                            modifier=Modifier.testTag("today_replace_${m.id}")
+                        ) {
+                            Icon(
+                                imageVector=Icons.Outlined.SwapHoriz,
+                                contentDescription="替换${m.title}",
+                                modifier=Modifier.size(20.dp),
+                                tint=MaterialTheme.colorScheme.primary
+                            )
+                        }
+                        IconButton(
+                            onClick={draft=draft.copy(items=draft.items.at(i,x.copy(skip=!x.skip)))},
+                            enabled=!x.skip || !b.blocked(m),
+                            modifier=Modifier.testTag("today_skip_${m.id}")
+                        ) {
+                            Icon(
+                                imageVector=if(x.skip)Icons.Rounded.Restore else Icons.Outlined.VisibilityOff,
+                                contentDescription=if(x.skip)"恢复${m.title}" else "跳过${m.title}",
+                                modifier=Modifier.size(20.dp).alpha(if(!x.skip || !b.blocked(m))1f else 0.35f),
+                                tint=if(x.skip)MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurfaceVariant
+                            )
+                        }
+                    }
+                }
             }
         }
         item {
+            Spacer(Modifier.height(2.dp))
             Boxed {
                 Head("下一次")
                 val next=(1..30).firstOrNull{b.slot(d+it).lesson.items.isNotEmpty()}
@@ -206,5 +336,8 @@ fun List<String>.toggle(x:String)=if(x in this)this-x else this+x
     if(panel=="quick")Quick(app,s,d){panel=""}
     if(replace>=0 && replace<draft.items.size)Picker(app,b,draft.items[replace].id,{replace=-1}){m->
         draft=draft.copy(items=draft.items.at(replace,draft.items[replace].replaced(m)));replace=-1
+    }
+    preview?.let { m ->
+        ExercisePreviewDialog(move=m,close={preview=null})
     }
 }

@@ -33,7 +33,7 @@ fun Context.loadText(uri:Uri):String {
 fun Context.writeText(uri:Uri,s:String,gzip:Boolean) {
     require(uri.scheme=="content")
     val bytes=s.encodeToByteArray()
-    require(bytes.size<=32*1024*1024) { "超过可恢复的大小，请先按日期导出复盘，扩大并测试恢复上限后再迁移" }
+    require(bytes.size<=32*1024*1024) { "备份文件超过 32 MB 上限，请改为按日期导出复盘文本。" }
     requireNotNull(contentResolver.openOutputStream(uri,"wt")).use { out ->
         if(gzip)GZIPOutputStream(out).use{it.write(bytes)} else out.write(bytes)
     }

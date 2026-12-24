@@ -62,13 +62,29 @@ class MainActivity:ComponentActivity() {
 private data class Palette(val name:String,val primary:Long,val second:Long,val bg:Long,
     val tint:Long,val ink:Long,val night:Long,val vivid:Long)
 private val themes=listOf(
-    Palette("松绿",0xff08754b,0xff346856,0xfff2f8f4,0xffd1f6e2,0xff102b21,0xff101e18,0xff78e6ae),
+    Palette("松绿",0xff08754b,0xff346856,0xfff2f8f4,0xffd1f6e2,0xff102b21,0xff101e18,0xff6df0ae),
     Palette("暖橙",0xffab4700,0xff815333,0xfffff6ef,0xffffdcc0,0xff392012,0xff281c15,0xffffb779),
     Palette("海蓝",0xff105aa6,0xff426276,0xfff1f6ff,0xffd1e5ff,0xff102849,0xff111f31,0xff9fcaff),
     Palette("鸢紫",0xff6541a6,0xff775373,0xfff8f4ff,0xffe9dcff,0xff302049,0xff231933,0xffcdb2ff),
     Palette("莓红",0xffa62d56,0xff875065,0xfffff3f6,0xffffd9e5,0xff45152a,0xff2a141e,0xffffabc6),
     Palette("石墨",0xff3c505e,0xff56636d,0xfff4f6f7,0xffdbe5ec,0xff16232b,0xff161c21,0xffbbd4e6)
 )
+data class HeroTheme(
+    val deepBg: Color,
+    val accent: Color,
+    val accentMid: Color,
+    val accentDim: Color,
+    val onAccent: Color
+)
+fun heroTheme(b: Book?): HeroTheme {
+    val p = themes[(b?.palette ?: 0).coerceIn(themes.indices)]
+    val deep = androidx.compose.ui.graphics.lerp(Color(p.night), Color.Black, 0.55f)
+    val accent = Color(p.vivid)
+    val onAccent = androidx.compose.ui.graphics.lerp(Color(p.night), Color.Black, 0.35f)
+    val mid = androidx.compose.ui.graphics.lerp(accent, Color(p.primary), 0.52f)
+    val dim = androidx.compose.ui.graphics.lerp(Color(p.primary), deep, 0.45f)
+    return HeroTheme(deepBg = deep, accent = accent, accentMid = mid, accentDim = dim, onAccent = onAccent)
+}
 private fun colors(b:Book?):ColorScheme {
     val p=themes[b?.palette?:0]
     val dark=b?.dark==true

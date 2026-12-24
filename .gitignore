@@ -1,19 +1,59 @@
+# Build artifacts and Gradle/Kotlin caches
+.gradle/
+.kotlin/
+build/
+**/build/
+.build-outputs/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+output-metadata.json
+
+# IDE and OS files
+.idea/
 *.iml
-.gradle
-.kotlin
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
+.vscode/
 .DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+
+# Local config and signing keys
 local.properties
 .env
+.env.local
+.env.*.local
 debug.keystore
+debug.keystore.base64
+*.keystore
+*.jks
+*.p12
+
+# AI Studio temp files and caches
+.aistudio/
 .android-preview/
+public/assets/aistudio/
+
+# Python caches and virtualenvs
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Generated artifacts (reproducible via tools/plan.py)
+/lite24.json
+
+# Upstream exercise demo photos (fetched on demand via tools/media.py)
+# Note: keep sources/, tools/, and app/src/main/assets/*.json tracked.
+app/src/main/assets/exercises/
+!.env.example

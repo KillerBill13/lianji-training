@@ -52,7 +52,7 @@ if (a/'catalog.json').exists():
     catalog=decode(a/'catalog.json')
     assert len(catalog)==len({m['id'] for m in catalog})>0
     assert all(m['id'].startswith('fed:') and 'images' not in m for m in catalog)
-else:print('提示：尚未打包开源动作库，发布前运行 catalog.py。')
+else:print('提示：未检测到 catalog.json，可运行 python3 tools/catalog.py build 生成。')
 manifest=read(root/'app/src/main/AndroidManifest.xml')
 assert 'foregroundServiceType="health"' in manifest and 'SYSTEM_ALERT_WINDOW' not in manifest
 assert 'mediaPlayback' not in manifest

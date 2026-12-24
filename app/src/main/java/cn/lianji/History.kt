@@ -228,6 +228,6 @@ fun Goal.best(s:State):Int {
         MainButton("保存标定",profile!=null && Model.velocity(profile,profile.points.firstOrNull()?.speed,source.trim())!=null){
             app.book { it.copy(profiles=it.profiles+(m.id to requireNotNull(profile))) };close()
         }
-        Note("至少三档不同负荷、负斜率、拟合优度达到 0.80 才显示范围内插值。这是软件质量门槛。")
+        Note("至少填写三档不同负荷，且满足负斜率与拟合优度 ≥ 0.80 后显示参考区间。")
     }
 }

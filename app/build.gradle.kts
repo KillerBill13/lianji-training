@@ -1,4 +1,7 @@
 import com.google.gms.googleservices.GoogleServicesPlugin.MissingGoogleServicesStrategy
+import java.io.OutputStream
+import javax.inject.Inject
+import org.gradle.process.ExecOperations
 
 plugins {
   alias(libs.plugins.android.application)
@@ -81,6 +84,74 @@ secrets {
 }
 
 googleServices { missingGoogleServicesStrategy = MissingGoogleServicesStrategy.WARN }
+
+abstract class FetchExerciseMediaTask : DefaultTask() {
+  @get:Inject abstract val execOperations: ExecOperations
+  @get:Input abstract val scriptPath: Property<String>
+  @get:Input abstract val workDirPath: Property<String>
+  @get:Input abstract val skipFetch: Property<Boolean>
+
+  init {
+    outputs.upToDateWhen { false }
+  }
+
+  @TaskAction
+  fun run() {
+    if (skipFetch.get()) {
+      logger.lifecycle("已跳过动作示范图按需拉取（skipFetchExerciseMedia=true）。")
+      return
+    }
+    val script = File(scriptPath.get())
+    if (!script.isFile) {
+      logger.warn("未找到拉图脚本 ${script.path}，跳过动作示范图检查。")
+      return
+    }
+    val pythonCandidates = listOf("python3", "python")
+    val pythonCmd = pythonCandidates.firstOrNull { cmd ->
+      runCatching {
+        val result = execOperations.exec {
+          commandLine(cmd, "--version")
+          isIgnoreExitValue = true
+          standardOutput = OutputStream.nullOutputStream()
+          errorOutput = OutputStream.nullOutputStream()
+        }
+        result.exitValue == 0
+      }.getOrDefault(false)
+    }
+    if (pythonCmd == null) {
+      logger.warn("未检测到 Python 环境，跳过动作示范图按需拉取（缺失图片时将显示“暂无示范图”占位）。")
+      return
+    }
+    runCatching {
+      val result = execOperations.exec {
+        workingDir = File(workDirPath.get())
+        commandLine(pythonCmd, script.absolutePath, "--soft-fail")
+        isIgnoreExitValue = true
+      }
+      if (result.exitValue != 0) {
+        logger.warn("动作示范图脚本返回异常退出码 ${result.exitValue}，继续构建。")
+      }
+    }.onFailure { err ->
+      logger.warn("调用动作示范图拉取脚本失败，继续构建：${err.message}")
+    }
+  }
+}
+
+val skipMediaFlag = providers.gradleProperty("skipFetchExerciseMedia")
+  .map { it.equals("true", ignoreCase = true) }
+  .orElse(false)
+
+val fetchExerciseMedia by tasks.registering(FetchExerciseMediaTask::class) {
+  group = "assets"
+  description = "Checks local exercise demo photos and fetches missing ones via tools/media.py (soft-fail when offline)."
+  scriptPath.set(rootProject.file("tools/media.py").absolutePath)
+  workDirPath.set(rootProject.projectDir.absolutePath)
+  skipFetch.set(skipMediaFlag)
+}
+
+tasks.matching { it.name == "mergeDebugAssets" || it.name == "mergeReleaseAssets" }.configureEach {
+  dependsOn(fetchExerciseMedia)
+}
 
 // Some unused dependencies are commented out below instead of being removed.
 // This makes it easy to add them back in the future if needed.

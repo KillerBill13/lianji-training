@@ -1,4 +1,4 @@
-"""开发机离线打包。只导出经校对的字段，绝不下载图片。Python 3.10+ 无第三方依赖。"""
+"""离线生成内置中文动作库 app/src/main/assets/catalog.json。仅使用 Python 3.10+ 标准库，不下载图片。"""
 from pathlib import Path
 import csv, json, argparse, hashlib, re, urllib.request
 ROOT=Path(__file__).resolve().parents[1]
@@ -72,7 +72,7 @@ def build():
     OUT.parent.mkdir(parents=True,exist_ok=True)
     tmp=OUT.with_suffix('.tmp')
     tmp.write_text(json.dumps(records,ensure_ascii=False),encoding='utf-8');tmp.replace(OUT)
-    print('已打包',len(records),'排除',len(data)-len(records),'仅文本，不含上游图片')
+    print('已生成 catalog.json：收录',len(records),'项，跳过',len(data)-len(records),'项（不含图片）')
 if __name__=='__main__':
     a=argparse.ArgumentParser()
     a.add_argument('command',choices=['prepare','build'])

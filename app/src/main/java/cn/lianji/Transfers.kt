@@ -117,7 +117,7 @@ data class ProfileFile(@kotlinx.serialization.EncodeDefault val type:String="lia
         item{Boxed {Head("后台提醒");key(tick){PermissionBar(app){tick++;permissionsChanged()}}}}
         item{Boxed {
             Head("训练数据")
-            Note("仅保存在本机。完整备份经过压缩，未加密。计划不含训练记录和个人标定。")
+            Note("数据保存在本机，导出计划不含训练记录和个人标定。")
             Field("复盘覆盖天数，0 为全部",days,true){days=it}
             formats.forEachIndexed { i,t->
                 Line {
@@ -131,10 +131,17 @@ data class ProfileFile(@kotlinx.serialization.EncodeDefault val type:String="lia
             if(s.live!=null)Note("请在完全结束训练后导入，避免覆盖计时状态。")
         }}
         item{Boxed{
-            Text("动作库 · "+b.moves.size+" 项")
-            Note("离线检索。数据源为自由动作数据库及计划所引用的动作。没有安装动作包时仍可使用示例。")
+            val imageCount by produceState(initialValue=0, c) {
+                value=withContext(Dispatchers.IO) {
+                    ExerciseMediaIndex.all(c).entries.count { (id, paths) ->
+                        id.startsWith("fed:") && paths.any { ExerciseMediaIndex.assetExists(c, it) }
+                    }
+                }
+            }
+            Text("动作库 · "+b.moves.size+" 项"+(if(imageCount>0)" · 含示范图 "+imageCount+" 项" else ""))
+            Note("支持按名称、肌群、器材离线检索。")
             Action("浏览与自建动作"){catalog=true}
-            if(b.moves.keys.none{it.startsWith("fed:")})Note("尚未打包开源动作库，请按交接说明导入数据后构建。")
+            if(b.moves.keys.none{it.startsWith("fed:")})Note("当前仅包含基础动作，可在此浏览或自建动作。")
         }}
         item{Spacer(Modifier.height(16.dp))}
     }

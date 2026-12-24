@@ -107,7 +107,7 @@ fun parseDay(t:String)=LocalDate.parse(t.trim()).toEpochDay().toInt()
                 tune=Tune(gain.toDouble(),manual.toDouble(),estimated.toDouble(),history.toInt(),trend.toDouble(),tempo.toDouble()))
             verifyPlan(next,b.moves);draft=next;advanced=false
         }}
-        Note("完整计划数据是进入本页时的快照，下面的按钮单独应用。")
+        Note("如需批量导入或编辑，可在此粘贴计划数据并校验应用。")
         OutlinedTextField(raw,{raw=it},label={Text("计划数据")},maxLines=8)
         Action("校验并用文本覆盖草稿"){app.safe{
             val next=codec.decodeFromString<Plan>(raw).copy(id=p.id)
