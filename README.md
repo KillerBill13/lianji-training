@@ -1,14 +1,5 @@
-<div align="center">
+![This repository does not have a banner.](./banner.png)
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-
-  <h1>Built with AI Studio</h2>
-
-  <p>The fastest path from prompt to production with Gemini.</p>
-
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
 # 练迹
 
 一款面向日常力量与间歇训练的中文离线 Android 原生应用，基于 Kotlin、Jetpack Compose 与 Material Design 3 构建。所有训练计划、记录与个人标定均存储在设备本地，无需注册账号即可使用。
@@ -71,7 +62,9 @@ python3 tools/media.py --timeout 90
 
 ```bash
 # 静态结构、XML、示例引用与 168 天日历检查
-python3 tools/check.py
+python3 tools/check.py<img width="2172" height="724" alt="1000149108" src="https://github.com/user-attachments/assets/2c9dac3b-4c83-4a67-9b4e-fff29df91fc1" />
+<img width="2172" height="724" alt="1000149108" src="https://github.com/user-attachments/assets/dbdd1e7c-1da1-4ff4-a8ab-830bf623fa59" />
+
 
 # 运行本地单元与 Robolectric 测试
 ./gradlew :app:testDebugUnitTest
@@ -98,3 +91,14 @@ python3 tools/catalog.py build
 - 所有训练数据仅保存在设备本地 SQLite 数据库中，无云端账号体系，不包含广告或第三方跟踪 SDK。
 - 示范图数据来源：`yuhonas/free-exercise-db`（Unlicense，固定提交 `583f22e`）。
 - 克隆仓库后即使未拉取图片直接编译安装，应用仍可完整使用，示范图位置会平滑显示「暂无示范图」占位，不会卡在加载状态。
+<div align="center">
+
+<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+
+  <h1>Built with AI Studio</h2>
+
+  <p>The fastest path from prompt to production with Gemini.</p>
+
+  <a href="https://aistudio.google.com/apps">Start building</a>
+
+</div>
