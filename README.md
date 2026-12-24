@@ -9,7 +9,6 @@
   <a href="https://aistudio.google.com/apps">Start building</a>
 
 </div>
-
 # 练迹
 
 一款面向日常力量与间歇训练的中文离线 Android 原生应用，基于 Kotlin、Jetpack Compose 与 Material Design 3 构建。所有训练计划、记录与个人标定均存储在设备本地，无需注册账号即可使用。
